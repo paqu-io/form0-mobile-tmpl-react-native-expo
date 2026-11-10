@@ -299,11 +299,11 @@
             "extra_elements": [
               {
                 "type": "TextField",
-                "key": "floor_reference",
-                "data_name": "floor_reference",
-                "label": "Floor reference",
+                "key": "floor_note",
+                "data_name": "floor_note",
+                "label": "Notes",
                 "display": "default",
-                "description": "Optional reference used on the building drawings.",
+                "description": "Optional notes about this floor.",
                 "description_mode": "subtext",
                 "required": false,
                 "required_conditions": null,
@@ -1039,6 +1039,7 @@
           }
         ]
       }
-    ]
+    ],
+    "measurement_system": "si"
   }
 }

@@ -22,6 +22,7 @@ const cloneRecord = (value) => {
 };
 
 export default function Form0Form({
+  locale = 'en',
   schema,
   initialValues,
   initialSnapshot,
@@ -188,6 +189,7 @@ export default function Form0Form({
 
   return (
     <FormRenderer
+          locale={locale}
       schema={schema}
       engineOptions={classifiedEngineOptions}
       initialValues={initialValues}

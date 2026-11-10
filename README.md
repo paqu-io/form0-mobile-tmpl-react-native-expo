@@ -196,3 +196,21 @@ persisting/restoring the matching freshness companion outside saved record value
 The starter includes **Nature Observation** (simple), **Equipment Checkout** (intermediate), and **Building Condition Survey** (advanced). These schemas are identical between web and mobile. See the [manual walkthrough](docs/starter-schema-review.md) for field interactions, event alerts, contact copying, and validation examples.
 
 Original schemas and their assets remain under `archive/starter-schemas/2026-10-31/` for reference and are excluded from npm packages and CLI-generated projects.
+
+## BuildingPlan units and language
+
+Set `schema.form.measurement_system` to `si` (default) or `imperial`. System lengths display
+in metres/feet and wall/plaster thicknesses in millimetres/inches; canonical system answers
+and geometry remain in metres.
+
+Pass your application's current language directly to the wrapper:
+
+```jsx
+<Form0Form schema={schema} locale={applicationLanguage} />
+```
+
+The `locale` prop is dynamic: EN/FR/IT/ES system labels, descriptions and preset choice display
+labels update while open drafts and engine sessions remain active. Regional variants are accepted;
+unsupported languages use English. Choice values and existing saved label snapshots stay stable.
+Custom authored labels retain their authored text. Plaster properties are collected per wall face;
+plaster drawing is deferred.
