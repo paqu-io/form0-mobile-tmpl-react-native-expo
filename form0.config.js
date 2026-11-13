@@ -72,7 +72,8 @@ export default {
    */
   interaction: {
     /**
-     * Default interaction mode when loading a form.
+     * Default interaction mode when opening an existing record. New records always start in Edit
+     * mode, so their schema defaults are filled in (as Reform opens new records).
      * @type {'edit' | 'view' | 'readonly'}
      * - 'edit': Start in Edit mode (user can immediately edit fields)
      * - 'view' | 'readonly': Start in View mode (user must tap Edit to make changes)

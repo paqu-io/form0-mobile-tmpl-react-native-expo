@@ -9,6 +9,7 @@ import {
 } from '../lib/record-utils.js';
 import { isLocalStorageEnabled, storeStructuredRecord } from '../lib/local-record-store.js';
 import { mediaPicker } from '../lib/media-picker.js';
+import { resolveInitialMode } from '../lib/interaction-mode.js';
 
 const FIELD_KEY_MODE = form0Config.output?.useKeys ? 'prefer-key' : 'data-name';
 const cloneRecord = (value) => {
@@ -40,14 +41,6 @@ export default function Form0Form({
   onSnapshotChange,
   ...props
 }) {
-  const resolveMode = (value) => {
-    if (!value) return null;
-    if (value === 'readonly' || value === 'view') {
-      return 'readonly';
-    }
-    return 'edit';
-  };
-
   const renderers = useMemo(() => {
     const resolved = {};
     if (form0Config.fieldRenderers) {
@@ -74,8 +67,11 @@ export default function Form0Form({
   );
 
   // Resolve effective values from props or config
-  const effectiveMode =
-    resolveMode(mode) || resolveMode(form0Config.interaction?.defaultMode) || 'edit';
+  const effectiveMode = resolveInitialMode({
+    mode,
+    recordKind,
+    defaultMode: form0Config.interaction?.defaultMode,
+  });
   const effectiveLabelPosition = labelPosition || form0Config.layout?.labelPosition || 'top';
   const effectiveLabelWidthPercent =
     labelWidthPercent ?? form0Config.layout?.labelWidthPercent ?? 30;
