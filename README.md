@@ -1,9 +1,23 @@
-# form0 React Native + Expo Template
+<p align="center">
+  <img
+    src=".github/assets/form0-icon.svg"
+    alt="form0 icon"
+    width="100"
+  />
+</p>
 
-[![CI](https://github.com/paqu-io/form0-mobile-tmpl-react-native-expo/actions/workflows/ci.yml/badge.svg)](https://github.com/paqu-io/form0-mobile-tmpl-react-native-expo/actions/workflows/ci.yml)
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
-[![Docs](https://img.shields.io/badge/docs-docs.form0.dev-2563eb)](https://docs.form0.dev)
-[![Website](https://img.shields.io/badge/site-form0.dev-0f172a)](https://form0.dev)
+<h1 align="center">form0 React Native + Expo Template</h1>
+
+<p align="center">
+  A React Native and Expo starter for building offline-capable, schema-driven mobile forms.
+</p>
+
+<p align="center">
+  <a href="https://github.com/paqu-io/form0-mobile-tmpl-react-native-expo/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/paqu-io/form0-mobile-tmpl-react-native-expo/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://docs.form0.dev"><img alt="Documentation" src="https://img.shields.io/badge/docs-docs.form0.dev-2563eb"></a>
+  <a href="https://form0.dev"><img alt="Website" src="https://img.shields.io/badge/site-form0.dev-0f172a"></a>
+  <a href="./LICENSE"><img alt="MIT License" src="https://img.shields.io/github/license/paqu-io/form0-mobile-tmpl-react-native-expo"></a>
+</p>
 
 > [!NOTE]
 > form0 is in active development and is available to use today. Its schema format and core
@@ -172,6 +186,10 @@ Report vulnerabilities according to this repository's [security policy](./SECURI
 
 See [SUPPORT.md](https://github.com/paqu-io/form0-mobile-tmpl-react-native-expo/blob/main/SUPPORT.md) for help and
 [CONTRIBUTING.md](https://github.com/paqu-io/form0-mobile-tmpl-react-native-expo/blob/main/CONTRIBUTING.md) to contribute.
+
+If you find form0 ecosystem useful, a ⭐ on GitHub or a mention
+in your project would be greatly appreciated.
+It helps others discover the project!
 
 ## 📄 License
 
