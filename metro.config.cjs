@@ -24,6 +24,11 @@ if (watchFolders.length > 0) {
       'react-native': path.resolve(projectRoot, 'node_modules/react-native'),
     },
     nodeModulesPaths: [path.resolve(projectRoot, 'node_modules')],
+    // Linked sibling repositories carry their own development copies of React and React Native in
+    // their node_modules; block them so every import resolves through the app's single copy.
+    blockList: watchFolders.map(
+      (folder) => new RegExp(`^${path.join(folder, 'node_modules').replace(/[/\\.]/g, '\\$&')}/.*`)
+    ),
   };
 }
 
