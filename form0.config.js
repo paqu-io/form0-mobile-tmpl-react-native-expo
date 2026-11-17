@@ -54,13 +54,11 @@ export default {
      * When set, these values will be merged with the base theme.
      * You can override any color, spacing, or typography value.
      *
-     * Example:
-     * customTheme: {
-     *   color: {
-     *     primary: '#10b981',
-     *     buttonBg: '#10b981',
-     *   },
-     * },
+     * The default theme is neutral; a brand usually changes only the accent (primary) and the
+     * primary action (buttonBg). See src/themes/brand-example.js for a complete example:
+     *
+     *   import { brandThemeLight } from './src/themes/brand-example.js';
+     *   customTheme: brandThemeLight,
      */
     customTheme: null,
   },
