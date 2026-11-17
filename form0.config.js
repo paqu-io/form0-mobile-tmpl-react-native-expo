@@ -114,9 +114,10 @@ export default {
    * Values are renderer identifiers that map to components in src/field-renderers/resolver.js
    */
   fieldRenderers: {
-    // Example:
-    // DateField: 'date-field-custom',
-    // TextField: 'text-field-custom',
+    // Native date and time pickers (src/field-renderers/date-time-pickers.js). Remove these two
+    // lines to use form0-react-native's typed fields only.
+    DateField: 'date-field-native',
+    TimeField: 'time-field-native',
   },
 
   /**

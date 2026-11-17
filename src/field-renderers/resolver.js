@@ -4,8 +4,11 @@
  * Map string identifiers from form0.config.js to React Native components.
  */
 
+import { DateFieldNative, TimeFieldNative } from './date-time-pickers.js';
+
 const RENDERER_MAP = {
-  // 'date-field-custom': CustomDateField,
+  'date-field-native': DateFieldNative,
+  'time-field-native': TimeFieldNative,
 };
 
 export function resolveRenderer(name) {
