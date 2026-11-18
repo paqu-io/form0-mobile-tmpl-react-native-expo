@@ -8,13 +8,44 @@
  *
  * Registered in resolver.js and selected in form0.config.js (fieldRenderers).
  */
-import React, { useState } from 'react';
-import { Modal, Platform, Pressable, View } from 'react-native';
+import React, { useLayoutEffect, useRef, useState } from 'react';
+import {
+  Animated,
+  Dimensions,
+  Easing,
+  Keyboard,
+  Modal,
+  Platform,
+  Pressable,
+  View,
+} from 'react-native';
 import DateTimePicker from '@react-native-community/datetimepicker';
 import { Calendar, Clock } from 'lucide-react-native';
 import { getFieldComponent, Text, useTheme } from 'form0-react-native';
 
+// The picker opens once the keyboard has closed: typing ends (as when a choice is picked), and a
+// picker opened while the keyboard closes is laid out on a resizing window, which flashes.
+function afterKeyboardCloses(open) {
+  if (typeof Keyboard.isVisible !== 'function' || !Keyboard.isVisible()) {
+    open();
+    return;
+  }
+  let done = false;
+  const finish = () => {
+    if (done) return;
+    done = true;
+    subscription.remove();
+    clearTimeout(timer);
+    open();
+  };
+  const subscription = Keyboard.addListener('keyboardDidHide', finish);
+  const timer = setTimeout(finish, 400);
+  Keyboard.dismiss();
+}
+
 const pad = (number) => String(number).padStart(2, '0');
+
+const AnimatedPressable = Animated.createAnimatedComponent(Pressable);
 
 function toDate(value, mode) {
   const now = new Date();
@@ -45,10 +76,22 @@ function createPickerField(fieldType, mode) {
     const { theme } = useTheme();
     const [open, setOpen] = useState(false);
     const [draft, setDraft] = useState(() => toDate(value, mode));
+    // The sheet is put out of view as it opens, before its first frame, then slides up.
+    const sheetOffset = useRef(new Animated.Value(Dimensions.get('window').height)).current;
+    useLayoutEffect(() => {
+      if (!open || Platform.OS === 'android') return;
+      sheetOffset.setValue(Dimensions.get('window').height * 0.5);
+      Animated.timing(sheetOffset, {
+        toValue: 0,
+        duration: 260,
+        easing: Easing.out(Easing.cubic),
+        useNativeDriver: true,
+      }).start();
+    }, [open, sheetOffset]);
 
     const openPicker = () => {
       setDraft(toDate(value, mode));
-      setOpen(true);
+      afterKeyboardCloses(() => setOpen(true));
     };
     const commit = (date) => {
       setOpen(false);
@@ -62,18 +105,26 @@ function createPickerField(fieldType, mode) {
             value={draft}
             mode={mode}
             is24Hour
-            onChange={(event, date) => commit(event.type === 'set' ? date : null)}
+            // onChange is deprecated in @react-native-community/datetimepicker 9.
+            onValueChange={(event, date) => commit(date)}
+            onDismiss={() => commit(null)}
           />
         ) : null
       ) : (
-        <Modal visible={open} transparent animationType="slide" onRequestClose={() => setOpen(false)}>
+        <Modal
+          visible={open}
+          transparent
+          animationType="fade"
+          onRequestClose={() => setOpen(false)}
+        >
           <Pressable
             style={{ flex: 1, justifyContent: 'flex-end', backgroundColor: 'rgba(0,0,0,0.35)' }}
             onPress={() => setOpen(false)}
           >
-            <Pressable
+            <AnimatedPressable
               onPress={(event) => event.stopPropagation()}
               style={{
+                transform: [{ translateY: sheetOffset }],
                 backgroundColor: theme.color.background,
                 borderTopLeftRadius: 20,
                 borderTopRightRadius: 20,
@@ -105,10 +156,10 @@ function createPickerField(fieldType, mode) {
                 mode={mode}
                 display="spinner"
                 is24Hour
-                onChange={(event, date) => date && setDraft(date)}
+                onValueChange={(event, date) => date && setDraft(date)}
                 textColor={theme.color.foreground}
               />
-            </Pressable>
+            </AnimatedPressable>
           </Pressable>
         </Modal>
       );
