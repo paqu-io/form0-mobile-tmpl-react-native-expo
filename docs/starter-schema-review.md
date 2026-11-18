@@ -50,8 +50,8 @@ Reset: use **All forms** and open a fresh form before testing another presentati
 1. Enter `EQ-014` in **Asset reference**.
 1. Enter `Laser distance meter` in **Item description**.
 1. Select **Existing damage** in **Condition at checkout**. Expect the damage guidance alert.
-1. Click **OK** in the alert. Expect **Existing damage notes** to appear.
-1. Click **Save** without entering damage notes. Expect `Describe the existing damage before saving this item.` and an open editor.
+1. Click **OK** in the alert. Expect **Existing damage notes** to appear, marked as required.
+1. Click **Save** without entering damage notes. Expect the required-field error on **Existing damage notes** and an open editor.
 1. Enter `Existing scratch on the case` in **Existing damage notes**.
 1. Click **Save** again. Expect the item to appear in the equipment list with its asset reference and description.
 1. Close the item editor if it remains open.

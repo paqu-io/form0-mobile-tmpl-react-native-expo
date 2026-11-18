@@ -93,17 +93,18 @@ test("equipment duration and date validation recover after correcting the return
   assert.deepEqual(engine.getDiagnostics(), []);
 });
 
-test("equipment item events run in row scope and require a damage description", () => {
+test("equipment item events run in row scope and damage notes are required while shown", () => {
   const engine = engineFor("equipment-checkout", { item_condition: "damaged", damage_notes: "" }, [
     row("equipment_items"),
   ]);
   assert.equal(dispatch(engine, "change", "item_condition").operations[0].operation, "ALERT");
-  assert.equal(
-    dispatch(engine, "validate-repeatable", "equipment_items").validationIssues.length,
-    1,
-  );
-  engine.setValue("damage_notes", "Existing scratch on the case.");
+  const state = engine.getState();
+  assert.equal(state.visible.damage_notes, true);
+  assert.equal(state.required.damage_notes, true);
+  // The engine's required check covers the notes, so no row validation event is needed.
   assert.deepEqual(dispatch(engine, "validate-repeatable", "equipment_items").validationIssues, []);
+  engine.setValue("damage_notes", "Existing scratch on the case.");
+  assert.equal(engine.getState().errors.damage_notes, undefined);
 });
 
 test("building survey condition, contact action, optional plan, and dates behave together", () => {
