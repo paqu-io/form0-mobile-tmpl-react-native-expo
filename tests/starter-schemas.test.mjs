@@ -1,7 +1,14 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { createFormEngine, validateSchema } from "form0-core";
+import {
+  buildFormRecordSnapshot,
+  createBuildingPlanSession,
+  createFormEngine,
+  expandBuildingPlanSchema,
+  readBuildingPlanRecord,
+  validateSchema,
+} from "form0-core";
 import { starterForms } from "../src/forms/catalog.js";
 
 const schemas = new Map();
@@ -167,4 +174,160 @@ test("all supporting-image references resolve to bundled PNG assets", async () =
     );
     assert.equal(bytes.subarray(0, 8).toString("hex"), "89504e470d0a1a0a");
   }
+});
+
+// The survey's plan (2026-12-13): its own fields in the plan's elements, and an example plan the
+// survey starts from. A plan field's name in the expanded form is internal; the schema's events,
+// calculations and conditions use the names written in the schema.
+const survey = schemas.get("building-condition-survey");
+const surveyPlan = expandBuildingPlanSchema(survey).buildingPlanMeta[0];
+const planName = (node, name) =>
+  surveyPlan.repeatablesByNodeKey[node].fieldsByOriginalDataName[name]?.dataName ?? name;
+const choiceValue = (value) => value?.choice?.[0]?.value ?? value?.other?.[0]?.value ?? null;
+// The observations list in a room, and its fields.
+const observations = surveyPlan.repeatablesByNodeKey.rooms.fieldsByOriginalDataName.plan_observations;
+const observationName = (name) =>
+  observations.children.find((entry) => entry.originalDataName === name).dataName;
+// An entry engine runs in its rows' scope: the plan's elements down to the one it edits.
+const nodeRow = (node) => row(surveyPlan.repeatablesByNodeKey[node].preferredKey);
+const inPlan = (...nodes) => ["floors", ...nodes].map(nodeRow);
+
+async function startRecord(id) {
+  try {
+    return JSON.parse(
+      await readFile(new URL(`../src/forms/${id}/start-record.json`, import.meta.url)),
+    );
+  } catch (error) {
+    if (error.code === "ENOENT") return null;
+    throw error;
+  }
+}
+
+async function startPlan() {
+  const record = await startRecord("building-condition-survey");
+  assert.ok(record, "the survey has a start record");
+  const snapshot = buildFormRecordSnapshot(expandBuildingPlanSchema(survey).schema, record);
+  const plan = readBuildingPlanRecord({
+    meta: surveyPlan,
+    record: { values: snapshot.raw_values, repeatable: snapshot.repeatable },
+  });
+  return { snapshot, plan };
+}
+
+test("only the survey starts from an example: one floor, four rooms, doors, windows, a boiler", async () => {
+  assert.equal(await startRecord("nature-observation"), null);
+  assert.equal(await startRecord("equipment-checkout"), null);
+  const { snapshot, plan } = await startPlan();
+  assert.equal(choiceValue(snapshot.raw_values.include_plan), "yes");
+  assert.equal(plan.floors.length, 1);
+  const [floor] = plan.floors;
+  assert.deepEqual(
+    floor.rooms.map((room) => choiceValue(room.values.room_name)).sort(),
+    ["Bathroom", "bedroom", "kitchen", "living_room"],
+  );
+  assert.equal(floor.walls.flatMap((wall) => wall.doors).length, 4);
+  assert.equal(floor.walls.flatMap((wall) => wall.windows).length, 4);
+  const objects = floor.rooms.flatMap((room) => room.objects);
+  assert.deepEqual(
+    objects.map((object) => choiceValue(object.values.object_category)),
+    ["boiler"],
+  );
+});
+
+test("walls take the floor's typical material, and one wall keeps its own", async () => {
+  const { plan } = await startPlan();
+  const [floor] = plan.floors;
+  assert.equal(choiceValue(floor.values.wall_material_default), "brick");
+  const materials = floor.walls.map((wall) => choiceValue(wall.properties.wall_material));
+  assert.equal(materials.filter((value) => value === "timber_frame").length, 1);
+  assert.ok(materials.every((value) => ["brick", "timber_frame"].includes(value)));
+  // A room drawn on a new floor takes that floor's material too.
+  const session = createBuildingPlanSession({ properties: surveyPlan.properties });
+  const stone = { choice: [{ value: "stone", label: "Stone" }], other: [] };
+  const floorId = session.apply({
+    type: "create_floor",
+    values: { wall_material_default: stone },
+  }).created.id;
+  session.apply({ type: "create_room", floorId, rectangle: { x: 0, y: 0, width: 4, height: 3 } });
+  for (const wall of session.getSnapshot().floors[0].walls)
+    assert.equal(choiceValue(wall.properties.wall_material), "stone");
+});
+
+test("a wall side's damage details follow that side's condition; urgent damage asks for a photo", () => {
+  const side = planName("walls", "wall_condition");
+  const outside = planName("walls", "wall_condition_outside");
+  const description = planName("walls", "damage_description");
+  const outsideDescription = planName("walls", "damage_description_outside");
+  // The outside side shows on an exterior wall: core sets its applicability flag.
+  const applicable = JSON.stringify(
+    surveyPlan.repeatablesByNodeKey.walls.fieldsByOriginalDataName.damage_description_outside.field
+      .visible_conditions,
+  ).match(/"field_id":"([^"]*applicable[^"]*)"/)[1];
+  const flag = surveyPlan.repeatablesByNodeKey.walls.fields.find((entry) => entry.key === applicable);
+  const engine = engineFor(
+    "building-condition-survey",
+    { [side]: "attention", [outside]: "good", [flag.dataName]: 1 },
+    inPlan("rooms", "walls"),
+  );
+  assert.equal(engine.getState().visible[description], true);
+  assert.equal(engine.getState().required[description], true);
+  assert.equal(engine.getState().visible[planName("walls", "damage_photos")], true);
+  assert.equal(engine.getState().visible[outsideDescription], false);
+  engine.setValue(outside, "urgent");
+  engine.eval();
+  assert.equal(engine.getState().visible[outsideDescription], true);
+  assert.equal(dispatch(engine, "change", outside).operations[0].operation, "ALERT");
+  engine.setValue(side, "urgent");
+  assert.equal(dispatch(engine, "change", side).operations[0].operation, "ALERT");
+});
+
+test("a room's finish to order is its area plus 10%, shown when the finish is replaced", () => {
+  const order = planName("rooms", "finish_to_order_m2");
+  const engine = engineFor(
+    "building-condition-survey",
+    {
+      [planName("rooms", "room_area")]: 12.25,
+      [planName("rooms", "replace_floor_finish")]: "yes",
+    },
+    inPlan("rooms"),
+  );
+  assert.equal(engine.getState().values[order], 13.48);
+  assert.equal(engine.getState().visible[order], true);
+  engine.setValue(planName("rooms", "replace_floor_finish"), "no");
+  engine.eval();
+  assert.equal(engine.getState().visible[order], false);
+});
+
+test("the plan's urgent observations need a next action, as Rooms surveyed's do", () => {
+  const priority = observationName("plan_observation_priority");
+  const engine = engineFor(
+    "building-condition-survey",
+    { [priority]: "urgent", [observationName("plan_next_action")]: "" },
+    [...inPlan("rooms"), row(observations.key)],
+  );
+  assert.equal(dispatch(engine, "change", priority).operations[0].operation, "ALERT");
+  const list = observations.dataName;
+  assert.equal(dispatch(engine, "validate-repeatable", list).validationIssues.length, 1);
+  engine.setValue(observationName("plan_next_action"), "Find the source of the damp.");
+  assert.deepEqual(dispatch(engine, "validate-repeatable", list).validationIssues, []);
+});
+
+test("an object's service date is asked for a boiler", () => {
+  const category = planName("objects", "object_category");
+  const due = planName("objects", "service_due_on");
+  const engine = engineFor(
+    "building-condition-survey",
+    { [category]: "boiler" },
+    inPlan("rooms", "objects"),
+  );
+  assert.equal(engine.getState().visible[due], true);
+  engine.setValue(category, "radiator");
+  engine.eval();
+  assert.equal(engine.getState().visible[due], false);
+});
+
+test("Rooms surveyed shows only without a building layout", () => {
+  assert.equal(engineFor("building-condition-survey", { include_plan: "yes" }).getState().visible.rooms, false);
+  assert.equal(engineFor("building-condition-survey", { include_plan: "no" }).getState().visible.rooms, true);
+  assert.equal(engineFor("building-condition-survey").getState().visible.rooms, true);
 });

@@ -49,7 +49,7 @@
       "elements": ["building_ref", "building_name"]
     },
     "events": {
-      "code": "ON('change', 'overall_condition', function () {\n  if (CHOICEVALUE($overall_condition) === 'urgent') {\n    ALERT('Urgent follow-up', 'Describe the observation and record the next action and a follow-up contact.');\n  }\n});\n\nON('change', 'copy_assessor', function () {\n  if (CHOICEVALUE($copy_assessor) === 'yes' && $assessor) {\n    SETVALUE('follow_up_contact', $assessor);\n  }\n});\n\nON('validate-record', function () {\n  if ($follow_up_on && $inspection_on && DAYS($follow_up_on, $inspection_on) < 0) {\n    INVALID('The follow-up date cannot be before the inspection date.');\n  }\n});\n\nON('change', 'finding_priority', function () {\n  if (CHOICEVALUE($finding_priority) === 'urgent') {\n    ALERT('Document the next action', 'Record what should happen next for this observation.');\n  }\n});\n\nON('validate-repeatable', 'findings', function () {\n  if (CHOICEVALUE($finding_priority) === 'urgent' && (!$next_action || !$next_action.trim())) {\n    INVALID('Record a next action for this urgent observation.');\n  }\n});"
+      "code": "ON('change', 'overall_condition', function () {\n  if (CHOICEVALUE($overall_condition) === 'urgent') {\n    ALERT('Urgent follow-up', 'Describe the observation and record the next action and a follow-up contact.');\n  }\n});\n\nON('change', 'copy_assessor', function () {\n  if (CHOICEVALUE($copy_assessor) === 'yes' && $assessor) {\n    SETVALUE('follow_up_contact', $assessor);\n  }\n});\n\nON('validate-record', function () {\n  if ($follow_up_on && $inspection_on && DAYS($follow_up_on, $inspection_on) < 0) {\n    INVALID('The follow-up date cannot be before the inspection date.');\n  }\n});\n\nON('change', 'finding_priority', function () {\n  if (CHOICEVALUE($finding_priority) === 'urgent') {\n    ALERT('Document the next action', 'Record what should happen next for this observation.');\n  }\n});\n\nON('validate-repeatable', 'findings', function () {\n  if (CHOICEVALUE($finding_priority) === 'urgent' && (!$next_action || !$next_action.trim())) {\n    INVALID('Record a next action for this urgent observation.');\n  }\n});\n\nON('change', 'wall_condition', function () {\n  if (CHOICEVALUE($wall_condition) === 'urgent') {\n    ALERT('Photograph the damage', 'Add a photo of the damage to this side of the wall.');\n  }\n});\n\nON('change', 'wall_condition_outside', function () {\n  if (CHOICEVALUE($wall_condition_outside) === 'urgent') {\n    ALERT('Photograph the damage', 'Add a photo of the damage to this side of the wall.');\n  }\n});\n\nON('change', 'plan_observation_priority', function () {\n  if (CHOICEVALUE($plan_observation_priority) === 'urgent') {\n    ALERT('Document the next action', 'Record what should happen next for this observation.');\n  }\n});\n\nON('validate-repeatable', 'plan_observations', function () {\n  if (CHOICEVALUE($plan_observation_priority) === 'urgent' && (!$plan_next_action || !$plan_next_action.trim())) {\n    INVALID('Record a next action for this urgent observation.');\n  }\n});\n"
     },
     "elements": [
       {
@@ -317,6 +317,55 @@
                 "supporting_image": false,
                 "supporting_image_path": null,
                 "supporting_image_display": null
+              },
+              {
+                "type": "SingleChoiceField",
+                "key": "wall_material_default",
+                "data_name": "wall_material_default",
+                "label": "Typical wall material",
+                "display": "default",
+                "description": "Each wall on this floor starts with it; a wall can change its own.",
+                "description_mode": "subtext",
+                "required": false,
+                "required_conditions": null,
+                "visible": true,
+                "visible_conditions": null,
+                "read_only": false,
+                "read_only_conditions": null,
+                "default_value": null,
+                "supporting_image": false,
+                "supporting_image_path": null,
+                "supporting_image_display": null,
+                "allow_other": true,
+                "is_searchable": false,
+                "is_searchable_mode": null,
+                "choices": [
+                  {
+                    "value": "brick",
+                    "label": "Brick"
+                  },
+                  {
+                    "value": "concrete_block",
+                    "label": "Concrete block"
+                  },
+                  {
+                    "value": "reinforced_concrete",
+                    "label": "Reinforced concrete"
+                  },
+                  {
+                    "value": "timber_frame",
+                    "label": "Timber frame"
+                  },
+                  {
+                    "value": "stone",
+                    "label": "Stone"
+                  }
+                ],
+                "building_plan": {
+                  "property": "wall_material",
+                  "scope": "physical_wall",
+                  "inherit_to": "walls"
+                }
               }
             ]
           },
@@ -360,6 +409,93 @@
               },
               {
                 "type": "TextField",
+                "key": "damage_description",
+                "data_name": "damage_description",
+                "label": "Damage description",
+                "display": "default",
+                "description": "What you see and where on this side of the wall.",
+                "description_mode": "subtext",
+                "required": false,
+                "required_conditions": {
+                  "or": [
+                    {
+                      "field_id": "wall_condition",
+                      "operator": "equal_to",
+                      "value": "attention"
+                    },
+                    {
+                      "field_id": "wall_condition",
+                      "operator": "equal_to",
+                      "value": "urgent"
+                    }
+                  ]
+                },
+                "visible": false,
+                "visible_conditions": {
+                  "or": [
+                    {
+                      "field_id": "wall_condition",
+                      "operator": "equal_to",
+                      "value": "attention"
+                    },
+                    {
+                      "field_id": "wall_condition",
+                      "operator": "equal_to",
+                      "value": "urgent"
+                    }
+                  ]
+                },
+                "read_only": false,
+                "read_only_conditions": null,
+                "default_value": null,
+                "pattern": null,
+                "pattern_description": null,
+                "supporting_image": false,
+                "supporting_image_path": null,
+                "supporting_image_display": null,
+                "building_plan": {
+                  "scope": "wall_face",
+                  "on_split": "copy"
+                }
+              },
+              {
+                "type": "PhotoField",
+                "key": "damage_photos",
+                "data_name": "damage_photos",
+                "label": "Damage photos",
+                "display": "default",
+                "description": null,
+                "description_mode": null,
+                "required": false,
+                "required_conditions": null,
+                "visible": false,
+                "visible_conditions": {
+                  "or": [
+                    {
+                      "field_id": "wall_condition",
+                      "operator": "equal_to",
+                      "value": "attention"
+                    },
+                    {
+                      "field_id": "wall_condition",
+                      "operator": "equal_to",
+                      "value": "urgent"
+                    }
+                  ]
+                },
+                "read_only": false,
+                "read_only_conditions": null,
+                "default_value": null,
+                "min_length": null,
+                "max_length": 5,
+                "building_plan": {
+                  "scope": "wall_face",
+                  "on_split": "copy"
+                }
+              },
+              {
+                "type": "SingleChoiceField",
+                "key": "construction_material",
                 "data_name": "construction_material",
                 "label": "Construction material",
                 "display": "default",
@@ -372,19 +508,43 @@
                 "read_only": false,
                 "read_only_conditions": null,
                 "default_value": null,
-                "pattern": null,
-                "pattern_description": null,
                 "supporting_image": false,
                 "supporting_image_path": null,
-                "supporting_image_display": "default",
-                "key": "construction_material",
+                "supporting_image_display": null,
+                "allow_other": true,
+                "is_searchable": false,
+                "is_searchable_mode": null,
+                "choices": [
+                  {
+                    "value": "brick",
+                    "label": "Brick"
+                  },
+                  {
+                    "value": "concrete_block",
+                    "label": "Concrete block"
+                  },
+                  {
+                    "value": "reinforced_concrete",
+                    "label": "Reinforced concrete"
+                  },
+                  {
+                    "value": "timber_frame",
+                    "label": "Timber frame"
+                  },
+                  {
+                    "value": "stone",
+                    "label": "Stone"
+                  }
+                ],
                 "building_plan": {
+                  "property": "wall_material",
                   "scope": "physical_wall",
                   "on_split": "copy"
                 }
               },
               {
-                "type": "TextField",
+                "type": "SingleChoiceField",
+                "key": "surface_finish",
                 "data_name": "surface_finish",
                 "label": "Surface finish",
                 "display": "default",
@@ -397,12 +557,34 @@
                 "read_only": false,
                 "read_only_conditions": null,
                 "default_value": null,
-                "pattern": null,
-                "pattern_description": null,
                 "supporting_image": false,
                 "supporting_image_path": null,
-                "supporting_image_display": "default",
-                "key": "surface_finish",
+                "supporting_image_display": null,
+                "allow_other": true,
+                "is_searchable": false,
+                "is_searchable_mode": null,
+                "choices": [
+                  {
+                    "value": "paint",
+                    "label": "Paint"
+                  },
+                  {
+                    "value": "bare_plaster",
+                    "label": "Bare plaster"
+                  },
+                  {
+                    "value": "tiles",
+                    "label": "Tiles"
+                  },
+                  {
+                    "value": "wallpaper",
+                    "label": "Wallpaper"
+                  },
+                  {
+                    "value": "exposed_brick",
+                    "label": "Exposed brick"
+                  }
+                ],
                 "building_plan": {
                   "scope": "wall_face",
                   "on_split": "copy"
@@ -413,7 +595,8 @@
           "objects": {
             "extra_elements": [
               {
-                "type": "TextField",
+                "type": "SingleChoiceField",
+                "key": "object_category",
                 "data_name": "object_category",
                 "label": "Object category",
                 "display": "default",
@@ -426,12 +609,328 @@
                 "read_only": false,
                 "read_only_conditions": null,
                 "default_value": null,
-                "pattern": null,
-                "pattern_description": null,
                 "supporting_image": false,
                 "supporting_image_path": null,
-                "supporting_image_display": "default",
-                "key": "object_category"
+                "supporting_image_display": null,
+                "allow_other": true,
+                "is_searchable": false,
+                "is_searchable_mode": null,
+                "choices": [
+                  {
+                    "value": "boiler",
+                    "label": "Boiler"
+                  },
+                  {
+                    "value": "radiator",
+                    "label": "Radiator"
+                  },
+                  {
+                    "value": "electrical_panel",
+                    "label": "Electrical panel"
+                  },
+                  {
+                    "value": "meter",
+                    "label": "Meter"
+                  },
+                  {
+                    "value": "smoke_detector",
+                    "label": "Smoke detector"
+                  }
+                ]
+              },
+              {
+                "type": "DateField",
+                "key": "service_due_on",
+                "data_name": "service_due_on",
+                "label": "Service due",
+                "display": "default",
+                "description": null,
+                "description_mode": null,
+                "required": false,
+                "required_conditions": null,
+                "visible": false,
+                "visible_conditions": {
+                  "field_id": "object_category",
+                  "operator": "equal_to",
+                  "value": "boiler"
+                },
+                "read_only": false,
+                "read_only_conditions": null,
+                "default_value": null
+              }
+            ]
+          },
+          "rooms": {
+            "extra_elements": [
+              {
+                "type": "SingleChoiceField",
+                "key": "floor_finish",
+                "data_name": "floor_finish",
+                "label": "Floor finish",
+                "display": "default",
+                "description": null,
+                "description_mode": null,
+                "required": false,
+                "required_conditions": null,
+                "visible": true,
+                "visible_conditions": null,
+                "read_only": false,
+                "read_only_conditions": null,
+                "default_value": null,
+                "supporting_image": false,
+                "supporting_image_path": null,
+                "supporting_image_display": null,
+                "allow_other": true,
+                "is_searchable": false,
+                "is_searchable_mode": null,
+                "choices": [
+                  {
+                    "value": "tiles",
+                    "label": "Tiles"
+                  },
+                  {
+                    "value": "wood",
+                    "label": "Wood or parquet"
+                  },
+                  {
+                    "value": "carpet",
+                    "label": "Carpet"
+                  },
+                  {
+                    "value": "vinyl",
+                    "label": "Vinyl"
+                  },
+                  {
+                    "value": "bare_screed",
+                    "label": "Bare screed"
+                  }
+                ]
+              },
+              {
+                "type": "BooleanField",
+                "key": "replace_floor_finish",
+                "data_name": "replace_floor_finish",
+                "label": "Replace the floor finish?",
+                "display": "default",
+                "description": null,
+                "description_mode": null,
+                "required": false,
+                "required_conditions": null,
+                "visible": true,
+                "visible_conditions": null,
+                "read_only": false,
+                "read_only_conditions": null,
+                "default_value": null,
+                "supporting_image": false,
+                "supporting_image_path": null,
+                "supporting_image_display": null,
+                "third_option_enabled": false,
+                "choices": [
+                  {
+                    "value": "yes",
+                    "label": "Yes"
+                  },
+                  {
+                    "value": "no",
+                    "label": "No"
+                  }
+                ]
+              },
+              {
+                "type": "CalculatedField",
+                "key": "finish_to_order_m2",
+                "data_name": "finish_to_order_m2",
+                "label": "Finish to order (m²)",
+                "display": {
+                  "style": "numeric"
+                },
+                "description": "The room's area plus 10% for cuts and waste.",
+                "description_mode": "subtext",
+                "required": false,
+                "visible": false,
+                "visible_conditions": {
+                  "field_id": "replace_floor_finish",
+                  "operator": "equal_to",
+                  "value": "yes"
+                },
+                "read_only": true,
+                "supporting_image": false,
+                "supporting_image_path": null,
+                "supporting_image_display": null,
+                "calculate": "$room_area == null ? null : ROUND($room_area * 1.1, 2)"
+              },
+              {
+                "type": "SingleChoiceField",
+                "key": "plan_room_condition",
+                "data_name": "plan_room_condition",
+                "label": "Room condition",
+                "display": "default",
+                "description": null,
+                "description_mode": null,
+                "required": false,
+                "required_conditions": null,
+                "visible": true,
+                "visible_conditions": null,
+                "read_only": false,
+                "read_only_conditions": null,
+                "default_value": null,
+                "supporting_image": false,
+                "supporting_image_path": null,
+                "supporting_image_display": null,
+                "allow_other": false,
+                "is_searchable": false,
+                "is_searchable_mode": null,
+                "choices": [
+                  {
+                    "value": "good",
+                    "label": "Good"
+                  },
+                  {
+                    "value": "attention",
+                    "label": "Needs attention"
+                  },
+                  {
+                    "value": "urgent",
+                    "label": "Urgent follow-up"
+                  }
+                ]
+              },
+              {
+                "type": "RepeatableSection",
+                "key": "plan_observations",
+                "data_name": "plan_observations",
+                "label": "Observations",
+                "display": "drilldown",
+                "description": null,
+                "description_mode": null,
+                "visible": true,
+                "visible_conditions": null,
+                "location_enabled": false,
+                "location_required": false,
+                "title_field": {
+                  "type": "TitleField",
+                  "key": "@title",
+                  "data_name": "title",
+                  "label": "Record title",
+                  "display": "default",
+                  "enabled": true,
+                  "visible": true,
+                  "visible_conditions": null,
+                  "read_only": true,
+                  "read_only_conditions": null,
+                  "elements": ["plan_observation", "plan_observation_priority"]
+                },
+                "elements": [
+                  {
+                    "type": "TextField",
+                    "key": "plan_observation",
+                    "data_name": "plan_observation",
+                    "label": "Observation",
+                    "display": "default",
+                    "description": "Describe what you saw, including its position in the room.",
+                    "description_mode": "subtext",
+                    "required": true,
+                    "required_conditions": null,
+                    "visible": true,
+                    "visible_conditions": null,
+                    "read_only": false,
+                    "read_only_conditions": null,
+                    "default_value": null,
+                    "pattern": null,
+                    "pattern_description": null,
+                    "supporting_image": false,
+                    "supporting_image_path": null,
+                    "supporting_image_display": null
+                  },
+                  {
+                    "type": "SingleChoiceField",
+                    "key": "plan_observation_priority",
+                    "data_name": "plan_observation_priority",
+                    "label": "Follow-up priority",
+                    "display": "radio",
+                    "description": null,
+                    "description_mode": null,
+                    "required": true,
+                    "required_conditions": null,
+                    "visible": true,
+                    "visible_conditions": null,
+                    "read_only": false,
+                    "read_only_conditions": null,
+                    "default_value": "routine",
+                    "supporting_image": false,
+                    "supporting_image_path": null,
+                    "supporting_image_display": null,
+                    "allow_other": false,
+                    "is_searchable": false,
+                    "is_searchable_mode": null,
+                    "choices": [
+                      {
+                        "value": "routine",
+                        "label": "Routine"
+                      },
+                      {
+                        "value": "soon",
+                        "label": "Plan work soon"
+                      },
+                      {
+                        "value": "urgent",
+                        "label": "Urgent follow-up"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextField",
+                    "key": "plan_next_action",
+                    "data_name": "plan_next_action",
+                    "label": "Proposed next action",
+                    "display": "default",
+                    "description": null,
+                    "description_mode": null,
+                    "required": false,
+                    "required_conditions": null,
+                    "visible": false,
+                    "visible_conditions": {
+                      "or": [
+                        {
+                          "field_id": "plan_observation_priority",
+                          "operator": "equal_to",
+                          "value": "soon"
+                        },
+                        {
+                          "field_id": "plan_observation_priority",
+                          "operator": "equal_to",
+                          "value": "urgent"
+                        }
+                      ]
+                    },
+                    "read_only": false,
+                    "read_only_conditions": null,
+                    "default_value": null,
+                    "pattern": null,
+                    "pattern_description": null,
+                    "supporting_image": false,
+                    "supporting_image_path": null,
+                    "supporting_image_display": null
+                  },
+                  {
+                    "type": "PhotoField",
+                    "key": "plan_observation_photos",
+                    "data_name": "plan_observation_photos",
+                    "label": "Observation photos",
+                    "display": "default",
+                    "description": null,
+                    "description_mode": null,
+                    "required": false,
+                    "required_conditions": null,
+                    "visible": true,
+                    "visible_conditions": null,
+                    "read_only": false,
+                    "read_only_conditions": null,
+                    "default_value": null,
+                    "min_length": null,
+                    "max_length": 5
+                  }
+                ]
               }
             ]
           }
@@ -445,8 +944,12 @@
         "display": "drilldown",
         "description": null,
         "description_mode": null,
-        "visible": true,
-        "visible_conditions": null,
+        "visible": false,
+        "visible_conditions": {
+          "field_id": "include_plan",
+          "operator": "not_equal_to",
+          "value": "yes"
+        },
         "location_enabled": false,
         "location_required": false,
         "title_field": {

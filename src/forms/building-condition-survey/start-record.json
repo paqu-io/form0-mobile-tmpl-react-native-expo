@@ -1,0 +1,2968 @@
+{
+  "@status": null,
+  "@title": null,
+  "version": 1,
+  "draft": false,
+  "created_at_client": null,
+  "updated_at_client": null,
+  "created_at_server": null,
+  "updated_at_server": null,
+  "created_by": null,
+  "created_by_id": null,
+  "updated_by": null,
+  "updated_by_id": null,
+  "main_org_id": null,
+  "sub_org_id": null,
+  "project_id": null,
+  "created_location": null,
+  "updated_location": null,
+  "latitude": null,
+  "longitude": null,
+  "altitude": null,
+  "horizontal_accuracy": null,
+  "vertical_accuracy": null,
+  "created_duration": null,
+  "updated_duration": null,
+  "updated_duration_cumulative": null,
+  "form_id": null,
+  "id": null,
+  "changeset_id": null,
+  "created_at": null,
+  "updated_at": null,
+  "form_values": {
+    "include_plan": {
+      "choice_value": [
+        {
+          "value": "yes",
+          "label": "Yes"
+        }
+      ],
+      "other_value": []
+    },
+    "~bp_floors_a6f89942": [
+      {
+        "created_at": null,
+        "updated_at": null,
+        "created_at_client": null,
+        "updated_at_client": null,
+        "created_at_server": null,
+        "updated_at_server": null,
+        "updated_location": null,
+        "draft": false,
+        "id": "example-row-147",
+        "form_values": {
+          "~bp_floor_name_806ab36f": {
+            "choice_value": [
+              {
+                "value": "ground_floor",
+                "label": "Ground floor"
+              }
+            ],
+            "other_value": []
+          },
+          "~bp_floor_upper_number_b5156990": null,
+          "~bp_floor_basement_number_27d6e14f": null,
+          "~bp_floor_elevation_63ff08cb": 0,
+          "~bp_floor_structural_clear_height_eba8f029": 2.7,
+          "~bp_floor_interior_wall_thickness_8245377c": 0.12,
+          "~bp_floor_interior_plaster_295cfd70": {
+            "choice_value": [],
+            "other_value": []
+          },
+          "~bp_floor_interior_plaster_thickness_cf48dafd": null,
+          "~bp_floor_exterior_wall_thickness_95f8dbea": 0.3,
+          "~bp_floor_exterior_plaster_b0de0c9e": {
+            "choice_value": [],
+            "other_value": []
+          },
+          "~bp_floor_exterior_plaster_thickness_8845a6b": null,
+          "~bp_floor_ring_beam_ba611f9c": {
+            "choice_value": [],
+            "other_value": []
+          },
+          "~bp_floor_ring_beam_depth_46d131be": null,
+          "~bp_floor_lintel_band_16c84006": {
+            "choice_value": [],
+            "other_value": []
+          },
+          "~bp_floor_lintel_band_underside_c3acf1d4": null,
+          "~bp_floor_lintel_band_depth_189672a4": null,
+          "~bp_floor_sill_band_4373984a": {
+            "choice_value": [],
+            "other_value": []
+          },
+          "~bp_floor_sill_band_underside_e1541460": null,
+          "~bp_floor_sill_band_depth_bc70b408": null,
+          "~bp_floor_model_416076c1": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-1\",\"defaultProperties\":[],\"defaultValues\":{}}",
+          "~bp_floor_id_90e900f9": "example-1",
+          "~floor_note_4c362633": null,
+          "~wall_material_default_397bf102": {
+            "choice_value": [
+              {
+                "value": "brick",
+                "label": "Brick"
+              }
+            ],
+            "other_value": []
+          },
+          "~bp_physical_walls_40e4c50f": [
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-148",
+              "form_values": {
+                "~bp_wall_label_eb6e3edb": "W1",
+                "~bp_wall_geometry_9cdd01b": "{\"version\":2,\"unit\":\"meters\",\"segments\":[{\"id\":\"example-12\",\"start\":{\"x\":0,\"y\":-0.15},\"end\":{\"x\":5,\"y\":-0.15},\"referenceOffset\":0.15}]}",
+                "~bp_wall_height_6d7e50bc": 2.7,
+                "~bp_wall_thickness_c71e826b": 0.3,
+                "~bp_wall_model_da5845d0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"autoLabel\":\"W1\",\"id\":\"example-11\",\"referenceFaceId\":\"example-27\",\"lineage\":{}}",
+                "~bp_wall_ring_beam_166cd8a1": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_lintel_band_ed5c252f": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_sill_band_ec0e941b": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_id_e067a9e": "example-11",
+                "~bp_wall_start_x_496c6ec6": 0,
+                "~bp_wall_start_y_4a6c7059": -0.15,
+                "~bp_wall_end_x_cd57940f": 5,
+                "~bp_wall_end_y_cc57927c": -0.15,
+                "~bp_wall_length_a6d2dfbb": 5,
+                "~construction_material_204891fa": {
+                  "choice_value": [
+                    {
+                      "value": "brick",
+                      "label": "Brick"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_wall_sides_6a8dc02c": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-149",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-13\",\"sign\":-1,\"roomId\":null}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-150",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-14\",\"sign\":1,\"roomId\":\"example-2\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_doors_d03574fc": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-151",
+                    "form_values": {
+                      "~bp_door_label_373e14b0": "Entrance",
+                      "~bp_door_offset_b637339d": 0.82,
+                      "~bp_door_width_f7fcc236": 0.9,
+                      "~bp_door_height_f08fda49": 2.1,
+                      "~bp_doors_model_9204a378": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-138\",\"segmentId\":\"example-12\"}",
+                      "~bp_door_id_f20e0f87": "example-138",
+                      "~bp_door_wall_id_96f07d6a": "example-11",
+                      "~bp_door_wall_label_75ed591f": "W1"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_windows_37916ff4": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-152",
+                    "form_values": {
+                      "~bp_window_label_df06f1ac": "Window 1",
+                      "~bp_window_offset_2b073a41": 2.63,
+                      "~bp_window_width_59333052": 1.5,
+                      "~bp_window_height_b5b4932d": 1.4,
+                      "~bp_window_sill_height_8d71dbf8": 0.9,
+                      "~bp_windows_model_3423b84c": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-142\",\"segmentId\":\"example-12\"}",
+                      "~bp_window_id_a9e823b": "example-142",
+                      "~bp_window_wall_id_1bad7a06": "example-11",
+                      "~bp_window_wall_label_410de8a3": "W1"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_wall_beams_ae0bcb08": []
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-153",
+              "form_values": {
+                "~bp_wall_label_eb6e3edb": "W2",
+                "~bp_wall_geometry_9cdd01b": "{\"version\":2,\"unit\":\"meters\",\"segments\":[{\"id\":\"example-16\",\"start\":{\"x\":5.06,\"y\":0},\"end\":{\"x\":5.06,\"y\":4},\"referenceOffset\":0.06}]}",
+                "~bp_wall_height_6d7e50bc": 2.7,
+                "~bp_wall_thickness_c71e826b": 0.12,
+                "~bp_wall_model_da5845d0": "{\"version\":2,\"overrideProperties\":[\"wall_material\"],\"providerProperties\":[],\"autoLabel\":\"W2\",\"id\":\"example-15\",\"referenceFaceId\":\"example-29\",\"lineage\":{}}",
+                "~bp_wall_ring_beam_166cd8a1": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_lintel_band_ed5c252f": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_sill_band_ec0e941b": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_id_e067a9e": "example-15",
+                "~bp_wall_start_x_496c6ec6": 5.06,
+                "~bp_wall_start_y_4a6c7059": 0,
+                "~bp_wall_end_x_cd57940f": 5.06,
+                "~bp_wall_end_y_cc57927c": 4,
+                "~bp_wall_length_a6d2dfbb": 4,
+                "~construction_material_204891fa": {
+                  "choice_value": [
+                    {
+                      "value": "timber_frame",
+                      "label": "Timber frame"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_wall_sides_6a8dc02c": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-154",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-17\",\"sign\":-1,\"roomId\":\"example-35\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-155",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-18\",\"sign\":1,\"roomId\":\"example-2\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_doors_d03574fc": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-156",
+                    "form_values": {
+                      "~bp_door_label_373e14b0": "Door 1",
+                      "~bp_door_offset_b637339d": 1.6,
+                      "~bp_door_width_f7fcc236": 0.8,
+                      "~bp_door_height_f08fda49": 2.1,
+                      "~bp_doors_model_9204a378": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-139\",\"segmentId\":\"example-16\"}",
+                      "~bp_door_id_f20e0f87": "example-139",
+                      "~bp_door_wall_id_96f07d6a": "example-15",
+                      "~bp_door_wall_label_75ed591f": "W2"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_windows_37916ff4": [],
+                "~bp_wall_beams_ae0bcb08": []
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-157",
+              "form_values": {
+                "~bp_wall_label_eb6e3edb": "W3",
+                "~bp_wall_geometry_9cdd01b": "{\"version\":2,\"unit\":\"meters\",\"segments\":[{\"id\":\"example-20\",\"start\":{\"x\":5,\"y\":4.06},\"end\":{\"x\":4.62,\"y\":4.06},\"referenceOffset\":0.06}]}",
+                "~bp_wall_height_6d7e50bc": 2.7,
+                "~bp_wall_thickness_c71e826b": 0.12,
+                "~bp_wall_model_da5845d0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"autoLabel\":\"W3\",\"id\":\"example-19\",\"referenceFaceId\":\"example-31\",\"lineage\":{\"splitFromWallId\":\"example-19\",\"dividedFromWallId\":\"example-19\",\"automaticDivision\":\"adjacency\"}}",
+                "~bp_wall_ring_beam_166cd8a1": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_lintel_band_ed5c252f": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_sill_band_ec0e941b": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_id_e067a9e": "example-19",
+                "~bp_wall_start_x_496c6ec6": 5,
+                "~bp_wall_start_y_4a6c7059": 4.06,
+                "~bp_wall_end_x_cd57940f": 4.62,
+                "~bp_wall_end_y_cc57927c": 4.06,
+                "~bp_wall_length_a6d2dfbb": 0.38,
+                "~construction_material_204891fa": {
+                  "choice_value": [
+                    {
+                      "value": "brick",
+                      "label": "Brick"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_wall_sides_6a8dc02c": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-158",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-21\",\"sign\":-1,\"roomId\":\"example-102\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-159",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-22\",\"sign\":1,\"roomId\":\"example-2\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_doors_d03574fc": [],
+                "~bp_windows_37916ff4": [],
+                "~bp_wall_beams_ae0bcb08": []
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-160",
+              "form_values": {
+                "~bp_wall_label_eb6e3edb": "W3.1",
+                "~bp_wall_geometry_9cdd01b": "{\"version\":2,\"unit\":\"meters\",\"segments\":[{\"id\":\"example-74\",\"start\":{\"x\":4.5,\"y\":4.06},\"end\":{\"x\":0,\"y\":4.06},\"referenceOffset\":0.06}]}",
+                "~bp_wall_height_6d7e50bc": 2.7,
+                "~bp_wall_thickness_c71e826b": 0.12,
+                "~bp_wall_model_da5845d0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"autoLabel\":\"W3.1\",\"id\":\"example-73\",\"referenceFaceId\":\"example-92\",\"lineage\":{\"splitFromWallId\":\"example-19\",\"dividedFromWallId\":\"example-19\",\"automaticDivision\":\"adjacency\"}}",
+                "~bp_wall_ring_beam_166cd8a1": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_lintel_band_ed5c252f": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_sill_band_ec0e941b": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_id_e067a9e": "example-73",
+                "~bp_wall_start_x_496c6ec6": 4.5,
+                "~bp_wall_start_y_4a6c7059": 4.06,
+                "~bp_wall_end_x_cd57940f": 0,
+                "~bp_wall_end_y_cc57927c": 4.06,
+                "~bp_wall_length_a6d2dfbb": 4.5,
+                "~construction_material_204891fa": {
+                  "choice_value": [
+                    {
+                      "value": "brick",
+                      "label": "Brick"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_wall_sides_6a8dc02c": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-161",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-75\",\"sign\":-1,\"roomId\":\"example-64\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-162",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-76\",\"sign\":1,\"roomId\":\"example-2\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_doors_d03574fc": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-163",
+                    "form_values": {
+                      "~bp_door_label_373e14b0": "Door 2",
+                      "~bp_door_offset_b637339d": 1.85,
+                      "~bp_door_width_f7fcc236": 0.8,
+                      "~bp_door_height_f08fda49": 2.1,
+                      "~bp_doors_model_9204a378": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-140\",\"segmentId\":\"example-74\"}",
+                      "~bp_door_id_f20e0f87": "example-140",
+                      "~bp_door_wall_id_96f07d6a": "example-73",
+                      "~bp_door_wall_label_75ed591f": "W3.1"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_windows_37916ff4": [],
+                "~bp_wall_beams_ae0bcb08": []
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-164",
+              "form_values": {
+                "~bp_wall_label_eb6e3edb": "W4",
+                "~bp_wall_geometry_9cdd01b": "{\"version\":2,\"unit\":\"meters\",\"segments\":[{\"id\":\"example-24\",\"start\":{\"x\":-0.15,\"y\":4},\"end\":{\"x\":-0.15,\"y\":0},\"referenceOffset\":0.15}]}",
+                "~bp_wall_height_6d7e50bc": 2.7,
+                "~bp_wall_thickness_c71e826b": 0.3,
+                "~bp_wall_model_da5845d0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"autoLabel\":\"W4\",\"id\":\"example-23\",\"referenceFaceId\":\"example-33\",\"lineage\":{}}",
+                "~bp_wall_ring_beam_166cd8a1": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_lintel_band_ed5c252f": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_sill_band_ec0e941b": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_id_e067a9e": "example-23",
+                "~bp_wall_start_x_496c6ec6": -0.15,
+                "~bp_wall_start_y_4a6c7059": 4,
+                "~bp_wall_end_x_cd57940f": -0.15,
+                "~bp_wall_end_y_cc57927c": 0,
+                "~bp_wall_length_a6d2dfbb": 4,
+                "~construction_material_204891fa": {
+                  "choice_value": [
+                    {
+                      "value": "brick",
+                      "label": "Brick"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_wall_sides_6a8dc02c": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-165",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-25\",\"sign\":-1,\"roomId\":null}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-166",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-26\",\"sign\":1,\"roomId\":\"example-2\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_doors_d03574fc": [],
+                "~bp_windows_37916ff4": [],
+                "~bp_wall_beams_ae0bcb08": []
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-167",
+              "form_values": {
+                "~bp_wall_label_eb6e3edb": "W5",
+                "~bp_wall_geometry_9cdd01b": "{\"version\":2,\"unit\":\"meters\",\"segments\":[{\"id\":\"example-45\",\"start\":{\"x\":5.12,\"y\":-0.15},\"end\":{\"x\":8.12,\"y\":-0.15},\"referenceOffset\":0.15}]}",
+                "~bp_wall_height_6d7e50bc": 2.7,
+                "~bp_wall_thickness_c71e826b": 0.3,
+                "~bp_wall_model_da5845d0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"autoLabel\":\"W5\",\"id\":\"example-44\",\"referenceFaceId\":\"example-56\",\"lineage\":{}}",
+                "~bp_wall_ring_beam_166cd8a1": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_lintel_band_ed5c252f": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_sill_band_ec0e941b": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_id_e067a9e": "example-44",
+                "~bp_wall_start_x_496c6ec6": 5.12,
+                "~bp_wall_start_y_4a6c7059": -0.15,
+                "~bp_wall_end_x_cd57940f": 8.12,
+                "~bp_wall_end_y_cc57927c": -0.15,
+                "~bp_wall_length_a6d2dfbb": 3,
+                "~construction_material_204891fa": {
+                  "choice_value": [
+                    {
+                      "value": "brick",
+                      "label": "Brick"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_wall_sides_6a8dc02c": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-168",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-46\",\"sign\":-1,\"roomId\":null}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-169",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[\"wall_condition\",\"damage_description\"],\"providerProperties\":[],\"id\":\"example-47\",\"sign\":1,\"roomId\":\"example-35\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [
+                          {
+                            "value": "attention",
+                            "label": "Needs attention"
+                          }
+                        ],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": "Damp patch below the window.",
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_doors_d03574fc": [],
+                "~bp_windows_37916ff4": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-170",
+                    "form_values": {
+                      "~bp_window_label_df06f1ac": "Window 2",
+                      "~bp_window_offset_2b073a41": 0.9,
+                      "~bp_window_width_59333052": 1.2,
+                      "~bp_window_height_b5b4932d": 1.2,
+                      "~bp_window_sill_height_8d71dbf8": 1,
+                      "~bp_windows_model_3423b84c": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-143\",\"segmentId\":\"example-45\"}",
+                      "~bp_window_id_a9e823b": "example-143",
+                      "~bp_window_wall_id_1bad7a06": "example-44",
+                      "~bp_window_wall_label_410de8a3": "W5"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_wall_beams_ae0bcb08": []
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-171",
+              "form_values": {
+                "~bp_wall_label_eb6e3edb": "W6",
+                "~bp_wall_geometry_9cdd01b": "{\"version\":2,\"unit\":\"meters\",\"segments\":[{\"id\":\"example-49\",\"start\":{\"x\":8.27,\"y\":0},\"end\":{\"x\":8.27,\"y\":4},\"referenceOffset\":0.15}]}",
+                "~bp_wall_height_6d7e50bc": 2.7,
+                "~bp_wall_thickness_c71e826b": 0.3,
+                "~bp_wall_model_da5845d0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"autoLabel\":\"W6\",\"id\":\"example-48\",\"referenceFaceId\":\"example-58\",\"lineage\":{}}",
+                "~bp_wall_ring_beam_166cd8a1": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_lintel_band_ed5c252f": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_sill_band_ec0e941b": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_id_e067a9e": "example-48",
+                "~bp_wall_start_x_496c6ec6": 8.27,
+                "~bp_wall_start_y_4a6c7059": 0,
+                "~bp_wall_end_x_cd57940f": 8.27,
+                "~bp_wall_end_y_cc57927c": 4,
+                "~bp_wall_length_a6d2dfbb": 4,
+                "~construction_material_204891fa": {
+                  "choice_value": [
+                    {
+                      "value": "brick",
+                      "label": "Brick"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_wall_sides_6a8dc02c": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-172",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-50\",\"sign\":-1,\"roomId\":null}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-173",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-51\",\"sign\":1,\"roomId\":\"example-35\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_doors_d03574fc": [],
+                "~bp_windows_37916ff4": [],
+                "~bp_wall_beams_ae0bcb08": []
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-174",
+              "form_values": {
+                "~bp_wall_label_eb6e3edb": "W7",
+                "~bp_wall_geometry_9cdd01b": "{\"version\":2,\"unit\":\"meters\",\"segments\":[{\"id\":\"example-53\",\"start\":{\"x\":8.12,\"y\":4.06},\"end\":{\"x\":5.12,\"y\":4.06},\"referenceOffset\":0.06}]}",
+                "~bp_wall_height_6d7e50bc": 2.7,
+                "~bp_wall_thickness_c71e826b": 0.12,
+                "~bp_wall_model_da5845d0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"autoLabel\":\"W7\",\"id\":\"example-52\",\"referenceFaceId\":\"example-60\",\"lineage\":{}}",
+                "~bp_wall_ring_beam_166cd8a1": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_lintel_band_ed5c252f": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_sill_band_ec0e941b": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_id_e067a9e": "example-52",
+                "~bp_wall_start_x_496c6ec6": 8.12,
+                "~bp_wall_start_y_4a6c7059": 4.06,
+                "~bp_wall_end_x_cd57940f": 5.12,
+                "~bp_wall_end_y_cc57927c": 4.06,
+                "~bp_wall_length_a6d2dfbb": 3,
+                "~construction_material_204891fa": {
+                  "choice_value": [
+                    {
+                      "value": "brick",
+                      "label": "Brick"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_wall_sides_6a8dc02c": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-175",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[\"surface_finish\"],\"providerProperties\":[],\"id\":\"example-54\",\"sign\":-1,\"roomId\":\"example-102\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [
+                          {
+                            "value": "tiles",
+                            "label": "Tiles"
+                          }
+                        ],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-176",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[\"surface_finish\"],\"providerProperties\":[],\"id\":\"example-55\",\"sign\":1,\"roomId\":\"example-35\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [
+                          {
+                            "value": "paint",
+                            "label": "Paint"
+                          }
+                        ],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_doors_d03574fc": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-177",
+                    "form_values": {
+                      "~bp_door_label_373e14b0": "Door 3",
+                      "~bp_door_offset_b637339d": 1.1,
+                      "~bp_door_width_f7fcc236": 0.8,
+                      "~bp_door_height_f08fda49": 2.1,
+                      "~bp_doors_model_9204a378": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-141\",\"segmentId\":\"example-53\"}",
+                      "~bp_door_id_f20e0f87": "example-141",
+                      "~bp_door_wall_id_96f07d6a": "example-52",
+                      "~bp_door_wall_label_75ed591f": "W7"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_windows_37916ff4": [],
+                "~bp_wall_beams_ae0bcb08": []
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-178",
+              "form_values": {
+                "~bp_wall_label_eb6e3edb": "W8",
+                "~bp_wall_geometry_9cdd01b": "{\"version\":2,\"unit\":\"meters\",\"segments\":[{\"id\":\"example-78\",\"start\":{\"x\":4.56,\"y\":4.12},\"end\":{\"x\":4.56,\"y\":7.62},\"referenceOffset\":0.06}]}",
+                "~bp_wall_height_6d7e50bc": 2.7,
+                "~bp_wall_thickness_c71e826b": 0.12,
+                "~bp_wall_model_da5845d0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"autoLabel\":\"W8\",\"id\":\"example-77\",\"referenceFaceId\":\"example-96\",\"lineage\":{}}",
+                "~bp_wall_ring_beam_166cd8a1": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_lintel_band_ed5c252f": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_sill_band_ec0e941b": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_id_e067a9e": "example-77",
+                "~bp_wall_start_x_496c6ec6": 4.56,
+                "~bp_wall_start_y_4a6c7059": 4.12,
+                "~bp_wall_end_x_cd57940f": 4.56,
+                "~bp_wall_end_y_cc57927c": 7.62,
+                "~bp_wall_length_a6d2dfbb": 3.5,
+                "~construction_material_204891fa": {
+                  "choice_value": [
+                    {
+                      "value": "brick",
+                      "label": "Brick"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_wall_sides_6a8dc02c": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-179",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-79\",\"sign\":-1,\"roomId\":\"example-102\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-180",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-80\",\"sign\":1,\"roomId\":\"example-64\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_doors_d03574fc": [],
+                "~bp_windows_37916ff4": [],
+                "~bp_wall_beams_ae0bcb08": []
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-181",
+              "form_values": {
+                "~bp_wall_label_eb6e3edb": "W9",
+                "~bp_wall_geometry_9cdd01b": "{\"version\":2,\"unit\":\"meters\",\"segments\":[{\"id\":\"example-82\",\"start\":{\"x\":4.5,\"y\":7.77},\"end\":{\"x\":0,\"y\":7.77},\"referenceOffset\":0.15}]}",
+                "~bp_wall_height_6d7e50bc": 2.7,
+                "~bp_wall_thickness_c71e826b": 0.3,
+                "~bp_wall_model_da5845d0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"autoLabel\":\"W9\",\"id\":\"example-81\",\"referenceFaceId\":\"example-98\",\"lineage\":{}}",
+                "~bp_wall_ring_beam_166cd8a1": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_lintel_band_ed5c252f": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_sill_band_ec0e941b": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_id_e067a9e": "example-81",
+                "~bp_wall_start_x_496c6ec6": 4.5,
+                "~bp_wall_start_y_4a6c7059": 7.77,
+                "~bp_wall_end_x_cd57940f": 0,
+                "~bp_wall_end_y_cc57927c": 7.77,
+                "~bp_wall_length_a6d2dfbb": 4.5,
+                "~construction_material_204891fa": {
+                  "choice_value": [
+                    {
+                      "value": "brick",
+                      "label": "Brick"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_wall_sides_6a8dc02c": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-182",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-83\",\"sign\":-1,\"roomId\":null}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-183",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-84\",\"sign\":1,\"roomId\":\"example-64\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_doors_d03574fc": [],
+                "~bp_windows_37916ff4": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-184",
+                    "form_values": {
+                      "~bp_window_label_df06f1ac": "Window 3",
+                      "~bp_window_offset_2b073a41": 1.65,
+                      "~bp_window_width_59333052": 1.2,
+                      "~bp_window_height_b5b4932d": 1.4,
+                      "~bp_window_sill_height_8d71dbf8": 0.9,
+                      "~bp_windows_model_3423b84c": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-144\",\"segmentId\":\"example-82\"}",
+                      "~bp_window_id_a9e823b": "example-144",
+                      "~bp_window_wall_id_1bad7a06": "example-81",
+                      "~bp_window_wall_label_410de8a3": "W9"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_wall_beams_ae0bcb08": []
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-185",
+              "form_values": {
+                "~bp_wall_label_eb6e3edb": "W10",
+                "~bp_wall_geometry_9cdd01b": "{\"version\":2,\"unit\":\"meters\",\"segments\":[{\"id\":\"example-86\",\"start\":{\"x\":-0.15,\"y\":7.62},\"end\":{\"x\":-0.15,\"y\":4.12},\"referenceOffset\":0.15}]}",
+                "~bp_wall_height_6d7e50bc": 2.7,
+                "~bp_wall_thickness_c71e826b": 0.3,
+                "~bp_wall_model_da5845d0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"autoLabel\":\"W10\",\"id\":\"example-85\",\"referenceFaceId\":\"example-100\",\"lineage\":{}}",
+                "~bp_wall_ring_beam_166cd8a1": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_lintel_band_ed5c252f": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_sill_band_ec0e941b": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_id_e067a9e": "example-85",
+                "~bp_wall_start_x_496c6ec6": -0.15,
+                "~bp_wall_start_y_4a6c7059": 7.62,
+                "~bp_wall_end_x_cd57940f": -0.15,
+                "~bp_wall_end_y_cc57927c": 4.12,
+                "~bp_wall_length_a6d2dfbb": 3.5,
+                "~construction_material_204891fa": {
+                  "choice_value": [
+                    {
+                      "value": "brick",
+                      "label": "Brick"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_wall_sides_6a8dc02c": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-186",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-87\",\"sign\":-1,\"roomId\":null}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-187",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-88\",\"sign\":1,\"roomId\":\"example-64\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_doors_d03574fc": [],
+                "~bp_windows_37916ff4": [],
+                "~bp_wall_beams_ae0bcb08": []
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-188",
+              "form_values": {
+                "~bp_wall_label_eb6e3edb": "W11",
+                "~bp_wall_geometry_9cdd01b": "{\"version\":2,\"unit\":\"meters\",\"segments\":[{\"id\":\"example-112\",\"start\":{\"x\":8.27,\"y\":4.12},\"end\":{\"x\":8.27,\"y\":7.62},\"referenceOffset\":0.15}]}",
+                "~bp_wall_height_6d7e50bc": 2.7,
+                "~bp_wall_thickness_c71e826b": 0.3,
+                "~bp_wall_model_da5845d0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"autoLabel\":\"W11\",\"id\":\"example-111\",\"referenceFaceId\":\"example-132\",\"lineage\":{}}",
+                "~bp_wall_ring_beam_166cd8a1": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_lintel_band_ed5c252f": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_sill_band_ec0e941b": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_id_e067a9e": "example-111",
+                "~bp_wall_start_x_496c6ec6": 8.27,
+                "~bp_wall_start_y_4a6c7059": 4.12,
+                "~bp_wall_end_x_cd57940f": 8.27,
+                "~bp_wall_end_y_cc57927c": 7.62,
+                "~bp_wall_length_a6d2dfbb": 3.5,
+                "~construction_material_204891fa": {
+                  "choice_value": [
+                    {
+                      "value": "brick",
+                      "label": "Brick"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_wall_sides_6a8dc02c": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-189",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-113\",\"sign\":-1,\"roomId\":null}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-190",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-114\",\"sign\":1,\"roomId\":\"example-102\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_doors_d03574fc": [],
+                "~bp_windows_37916ff4": [],
+                "~bp_wall_beams_ae0bcb08": []
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-191",
+              "form_values": {
+                "~bp_wall_label_eb6e3edb": "W12",
+                "~bp_wall_geometry_9cdd01b": "{\"version\":2,\"unit\":\"meters\",\"segments\":[{\"id\":\"example-116\",\"start\":{\"x\":8.12,\"y\":7.77},\"end\":{\"x\":4.62,\"y\":7.77},\"referenceOffset\":0.15}]}",
+                "~bp_wall_height_6d7e50bc": 2.7,
+                "~bp_wall_thickness_c71e826b": 0.3,
+                "~bp_wall_model_da5845d0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"autoLabel\":\"W12\",\"id\":\"example-115\",\"referenceFaceId\":\"example-134\",\"lineage\":{}}",
+                "~bp_wall_ring_beam_166cd8a1": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_lintel_band_ed5c252f": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_sill_band_ec0e941b": {
+                  "choice_value": [],
+                  "other_value": []
+                },
+                "~bp_wall_id_e067a9e": "example-115",
+                "~bp_wall_start_x_496c6ec6": 8.12,
+                "~bp_wall_start_y_4a6c7059": 7.77,
+                "~bp_wall_end_x_cd57940f": 4.62,
+                "~bp_wall_end_y_cc57927c": 7.77,
+                "~bp_wall_length_a6d2dfbb": 3.5,
+                "~construction_material_204891fa": {
+                  "choice_value": [
+                    {
+                      "value": "brick",
+                      "label": "Brick"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_wall_sides_6a8dc02c": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-192",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-117\",\"sign\":-1,\"roomId\":null}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-193",
+                    "form_values": {
+                      "~bp_wall_side_model_e4d7e48b": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-118\",\"sign\":1,\"roomId\":\"example-102\"}",
+                      "~bp_wall_plaster_95fd8ad1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~bp_wall_plaster_thickness_c6771394": null,
+                      "~wall_condition_38ab228": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~damage_description_dd6e095a": null,
+                      "~damage_photos_2f8e5fe5": [],
+                      "~surface_finish_60680b55": {
+                        "choice_value": [],
+                        "other_value": []
+                      }
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_doors_d03574fc": [],
+                "~bp_windows_37916ff4": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-194",
+                    "form_values": {
+                      "~bp_window_label_df06f1ac": "Window 4",
+                      "~bp_window_offset_2b073a41": 1.45,
+                      "~bp_window_width_59333052": 0.6,
+                      "~bp_window_height_b5b4932d": 0.6,
+                      "~bp_window_sill_height_8d71dbf8": 1.5,
+                      "~bp_windows_model_3423b84c": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-145\",\"segmentId\":\"example-116\"}",
+                      "~bp_window_id_a9e823b": "example-145",
+                      "~bp_window_wall_id_1bad7a06": "example-115",
+                      "~bp_window_wall_label_410de8a3": "W12"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_wall_beams_ae0bcb08": []
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            }
+          ],
+          "~bp_rooms_46e50a38": [
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-195",
+              "form_values": {
+                "~bp_room_name_4e5f2668": {
+                  "choice_value": [
+                    {
+                      "value": "living_room",
+                      "label": "Living room"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_room_vertices_58538c6c": "{\"version\":2,\"unit\":\"meters\",\"vertices\":[{\"x\":0,\"y\":0,\"id\":\"example-3\"},{\"x\":5,\"y\":0,\"id\":\"example-4\"},{\"x\":5,\"y\":4,\"id\":\"example-5\"},{\"id\":\"example-120\",\"x\":4.62,\"y\":4,\"physicalBoundaryId\":\"example-119\"},{\"id\":\"example-90\",\"x\":4.5,\"y\":4,\"physicalBoundaryId\":\"example-89\"},{\"x\":0,\"y\":4,\"id\":\"example-6\"}]}",
+                "~bp_room_model_4b8e78c0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-2\",\"edges\":[{\"id\":\"example-7\",\"startId\":\"example-3\",\"endId\":\"example-4\"},{\"id\":\"example-8\",\"startId\":\"example-4\",\"endId\":\"example-5\"},{\"id\":\"example-9\",\"startId\":\"example-5\",\"endId\":\"example-120\"},{\"id\":\"example-121\",\"startId\":\"example-120\",\"endId\":\"example-90\",\"profile\":{\"wallId\":\"example-73\",\"sideSign\":1}},{\"id\":\"example-91\",\"startId\":\"example-90\",\"endId\":\"example-6\"},{\"id\":\"example-10\",\"startId\":\"example-6\",\"endId\":\"example-3\"}],\"defaultProperties\":[],\"defaultValues\":{}}",
+                "~bp_room_elevation_36b0e6ea": 0,
+                "~bp_room_structural_clear_height_a87290f8": 2.7,
+                "~bp_room_area_3c7ae2ce": 20,
+                "~bp_room_perimeter_23018b86": 18,
+                "~bp_room_id_934a75ee": "example-2",
+                "~floor_finish_e9830d92": {
+                  "choice_value": [
+                    {
+                      "value": "wood",
+                      "label": "Wood or parquet"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~replace_floor_finish_66d9824b": {
+                  "choice_value": [
+                    {
+                      "value": "no",
+                      "label": "No"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~plan_room_condition_a5ded8e3": {
+                  "choice_value": [
+                    {
+                      "value": "good",
+                      "label": "Good"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~plan_observations_c77e7759": [],
+                "~bp_columns_c4a54e7d": [],
+                "~bp_beams_97dc360e": [],
+                "~bp_objects_73ecd882": [],
+                "~bp_walls_130fb5f": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-196",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-27\",\"wallId\":\"example-11\",\"sideId\":\"example-14\",\"bindings\":[{\"id\":\"example-28\",\"segmentId\":\"example-12\",\"edgeId\":\"example-7\",\"interval\":[0,5],\"roomInterval\":[0,5],\"direction\":1,\"side\":1}],\"overrideProperties\":[],\"edgeIds\":[\"example-7\"]}",
+                      "~bp_wall_face_length_cd38450f": 5,
+                      "~bp_wall_face_wall_id_11a656c1": "example-11",
+                      "~bp_wall_face_wall_label_391282ba": "W1"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-197",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-29\",\"wallId\":\"example-15\",\"sideId\":\"example-18\",\"bindings\":[{\"id\":\"example-30\",\"segmentId\":\"example-16\",\"edgeId\":\"example-8\",\"interval\":[0,4],\"roomInterval\":[0,4],\"direction\":1,\"side\":1}],\"overrideProperties\":[],\"edgeIds\":[\"example-8\"]}",
+                      "~bp_wall_face_length_cd38450f": 4,
+                      "~bp_wall_face_wall_id_11a656c1": "example-15",
+                      "~bp_wall_face_wall_label_391282ba": "W2"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-198",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-31\",\"wallId\":\"example-19\",\"sideId\":\"example-22\",\"bindings\":[{\"id\":\"example-32\",\"segmentId\":\"example-20\",\"edgeId\":\"example-9\",\"interval\":[0,0.3799999999999999],\"roomInterval\":[0,0.3799999999999999],\"direction\":1,\"side\":1}],\"overrideProperties\":[],\"edgeIds\":[\"example-9\"],\"lineage\":{\"jogOriginFaceId\":\"example-31\"}}",
+                      "~bp_wall_face_length_cd38450f": 0.38,
+                      "~bp_wall_face_wall_id_11a656c1": "example-19",
+                      "~bp_wall_face_wall_label_391282ba": "W3"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-199",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-92\",\"wallId\":\"example-73\",\"sideId\":\"example-76\",\"bindings\":[{\"id\":\"example-93\",\"segmentId\":\"example-74\",\"edgeId\":\"example-91\",\"interval\":[0,4.5],\"roomInterval\":[0,4.5],\"direction\":1,\"side\":1}],\"overrideProperties\":[],\"edgeIds\":[\"example-91\"],\"lineage\":{\"jogOriginFaceId\":\"example-31\"}}",
+                      "~bp_wall_face_length_cd38450f": 4.62,
+                      "~bp_wall_face_wall_id_11a656c1": "example-73",
+                      "~bp_wall_face_wall_label_391282ba": "W3.1"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-200",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-33\",\"wallId\":\"example-23\",\"sideId\":\"example-26\",\"bindings\":[{\"id\":\"example-34\",\"segmentId\":\"example-24\",\"edgeId\":\"example-10\",\"interval\":[0,4],\"roomInterval\":[0,4],\"direction\":1,\"side\":1}],\"overrideProperties\":[],\"edgeIds\":[\"example-10\"]}",
+                      "~bp_wall_face_length_cd38450f": 4,
+                      "~bp_wall_face_wall_id_11a656c1": "example-23",
+                      "~bp_wall_face_wall_label_391282ba": "W4"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ]
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-201",
+              "form_values": {
+                "~bp_room_name_4e5f2668": {
+                  "choice_value": [
+                    {
+                      "value": "kitchen",
+                      "label": "Kitchen"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_room_vertices_58538c6c": "{\"version\":2,\"unit\":\"meters\",\"vertices\":[{\"x\":5.12,\"y\":0,\"id\":\"example-36\"},{\"x\":8.12,\"y\":0,\"id\":\"example-37\"},{\"x\":8.12,\"y\":4,\"id\":\"example-38\"},{\"x\":5.12,\"y\":4,\"id\":\"example-39\"}]}",
+                "~bp_room_model_4b8e78c0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-35\",\"edges\":[{\"id\":\"example-40\",\"startId\":\"example-36\",\"endId\":\"example-37\"},{\"id\":\"example-41\",\"startId\":\"example-37\",\"endId\":\"example-38\"},{\"id\":\"example-42\",\"startId\":\"example-38\",\"endId\":\"example-39\"},{\"id\":\"example-43\",\"startId\":\"example-39\",\"endId\":\"example-36\"}],\"defaultProperties\":[],\"defaultValues\":{}}",
+                "~bp_room_elevation_36b0e6ea": 0,
+                "~bp_room_structural_clear_height_a87290f8": 2.7,
+                "~bp_room_area_3c7ae2ce": 12,
+                "~bp_room_perimeter_23018b86": 14,
+                "~bp_room_id_934a75ee": "example-35",
+                "~floor_finish_e9830d92": {
+                  "choice_value": [
+                    {
+                      "value": "tiles",
+                      "label": "Tiles"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~replace_floor_finish_66d9824b": {
+                  "choice_value": [
+                    {
+                      "value": "no",
+                      "label": "No"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~plan_room_condition_a5ded8e3": {
+                  "choice_value": [
+                    {
+                      "value": "attention",
+                      "label": "Needs attention"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~plan_observations_c77e7759": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-218",
+                    "form_values": {
+                      "~plan_observation_8881e690": "Damp below the window.",
+                      "~plan_observation_priority_805a6ae1": {
+                        "choice_value": [],
+                        "other_value": []
+                      },
+                      "~plan_next_action_c9b005ee": "Find the source of the damp."
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null,
+                    "@title": "Damp below the window., Plan work soon"
+                  }
+                ],
+                "~bp_columns_c4a54e7d": [],
+                "~bp_beams_97dc360e": [],
+                "~bp_objects_73ecd882": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-206",
+                    "form_values": {
+                      "~bp_object_name_6d80b122": "Boiler",
+                      "~bp_object_x_dcc96223": 7.5,
+                      "~bp_object_y_dbc96090": 3.5,
+                      "~bp_objects_model_7a82bc23": "{\"version\":2,\"id\":\"example-146\",\"width\":0.5,\"height\":0.4,\"overrideProperties\":[],\"providerProperties\":[]}",
+                      "~bp_object_id_d1dacb4c": "example-146",
+                      "~object_category_f16aeb78": {
+                        "choice_value": [
+                          {
+                            "value": "boiler",
+                            "label": "Boiler"
+                          }
+                        ],
+                        "other_value": []
+                      },
+                      "~service_due_on_2979d2c6": "2027-03-01"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ],
+                "~bp_walls_130fb5f": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-202",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-56\",\"wallId\":\"example-44\",\"sideId\":\"example-47\",\"bindings\":[{\"id\":\"example-57\",\"segmentId\":\"example-45\",\"edgeId\":\"example-40\",\"interval\":[0,2.999999999999999],\"roomInterval\":[0,2.999999999999999],\"direction\":1,\"side\":1}],\"overrideProperties\":[\"wall_condition\",\"damage_description\"],\"edgeIds\":[\"example-40\"]}",
+                      "~bp_wall_face_length_cd38450f": 3,
+                      "~bp_wall_face_wall_id_11a656c1": "example-44",
+                      "~bp_wall_face_wall_label_391282ba": "W5"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-203",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-58\",\"wallId\":\"example-48\",\"sideId\":\"example-51\",\"bindings\":[{\"id\":\"example-59\",\"segmentId\":\"example-49\",\"edgeId\":\"example-41\",\"interval\":[0,4],\"roomInterval\":[0,4],\"direction\":1,\"side\":1}],\"overrideProperties\":[],\"edgeIds\":[\"example-41\"]}",
+                      "~bp_wall_face_length_cd38450f": 4,
+                      "~bp_wall_face_wall_id_11a656c1": "example-48",
+                      "~bp_wall_face_wall_label_391282ba": "W6"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-204",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-60\",\"wallId\":\"example-52\",\"sideId\":\"example-55\",\"bindings\":[{\"id\":\"example-61\",\"segmentId\":\"example-53\",\"edgeId\":\"example-42\",\"interval\":[0,2.999999999999999],\"roomInterval\":[0,2.999999999999999],\"direction\":1,\"side\":1}],\"overrideProperties\":[\"surface_finish\"],\"edgeIds\":[\"example-42\"]}",
+                      "~bp_wall_face_length_cd38450f": 3,
+                      "~bp_wall_face_wall_id_11a656c1": "example-52",
+                      "~bp_wall_face_wall_label_391282ba": "W7"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-205",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-62\",\"wallId\":\"example-15\",\"sideId\":\"example-17\",\"bindings\":[{\"id\":\"example-63\",\"segmentId\":\"example-16\",\"edgeId\":\"example-43\",\"interval\":[0,4],\"roomInterval\":[0,4],\"direction\":-1,\"side\":-1}],\"overrideProperties\":[],\"edgeIds\":[\"example-43\"]}",
+                      "~bp_wall_face_length_cd38450f": 4,
+                      "~bp_wall_face_wall_id_11a656c1": "example-15",
+                      "~bp_wall_face_wall_label_391282ba": "W2"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ]
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-207",
+              "form_values": {
+                "~bp_room_name_4e5f2668": {
+                  "choice_value": [
+                    {
+                      "value": "bedroom",
+                      "label": "Bedroom"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~bp_room_vertices_58538c6c": "{\"version\":2,\"unit\":\"meters\",\"vertices\":[{\"x\":0,\"y\":4.12,\"id\":\"example-65\"},{\"x\":4.5,\"y\":4.12,\"id\":\"example-66\"},{\"x\":4.5,\"y\":7.62,\"id\":\"example-67\"},{\"x\":0,\"y\":7.62,\"id\":\"example-68\"}]}",
+                "~bp_room_model_4b8e78c0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-64\",\"edges\":[{\"id\":\"example-69\",\"startId\":\"example-65\",\"endId\":\"example-66\"},{\"id\":\"example-70\",\"startId\":\"example-66\",\"endId\":\"example-67\"},{\"id\":\"example-71\",\"startId\":\"example-67\",\"endId\":\"example-68\"},{\"id\":\"example-72\",\"startId\":\"example-68\",\"endId\":\"example-65\"}],\"defaultProperties\":[],\"defaultValues\":{}}",
+                "~bp_room_elevation_36b0e6ea": 0,
+                "~bp_room_structural_clear_height_a87290f8": 2.7,
+                "~bp_room_area_3c7ae2ce": 15.75,
+                "~bp_room_perimeter_23018b86": 16,
+                "~bp_room_id_934a75ee": "example-64",
+                "~floor_finish_e9830d92": {
+                  "choice_value": [
+                    {
+                      "value": "carpet",
+                      "label": "Carpet"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~replace_floor_finish_66d9824b": {
+                  "choice_value": [
+                    {
+                      "value": "no",
+                      "label": "No"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~plan_room_condition_a5ded8e3": {
+                  "choice_value": [
+                    {
+                      "value": "good",
+                      "label": "Good"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~plan_observations_c77e7759": [],
+                "~bp_columns_c4a54e7d": [],
+                "~bp_beams_97dc360e": [],
+                "~bp_objects_73ecd882": [],
+                "~bp_walls_130fb5f": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-208",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-94\",\"wallId\":\"example-73\",\"sideId\":\"example-75\",\"bindings\":[{\"id\":\"example-95\",\"segmentId\":\"example-74\",\"edgeId\":\"example-69\",\"interval\":[0,4.5],\"roomInterval\":[0,4.5],\"direction\":-1,\"side\":-1}],\"overrideProperties\":[],\"edgeIds\":[\"example-69\"]}",
+                      "~bp_wall_face_length_cd38450f": 4.5,
+                      "~bp_wall_face_wall_id_11a656c1": "example-73",
+                      "~bp_wall_face_wall_label_391282ba": "W3.1"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-209",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-96\",\"wallId\":\"example-77\",\"sideId\":\"example-80\",\"bindings\":[{\"id\":\"example-97\",\"segmentId\":\"example-78\",\"edgeId\":\"example-70\",\"interval\":[0,3.5],\"roomInterval\":[0,3.5],\"direction\":1,\"side\":1}],\"overrideProperties\":[],\"edgeIds\":[\"example-70\"]}",
+                      "~bp_wall_face_length_cd38450f": 3.5,
+                      "~bp_wall_face_wall_id_11a656c1": "example-77",
+                      "~bp_wall_face_wall_label_391282ba": "W8"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-210",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-98\",\"wallId\":\"example-81\",\"sideId\":\"example-84\",\"bindings\":[{\"id\":\"example-99\",\"segmentId\":\"example-82\",\"edgeId\":\"example-71\",\"interval\":[0,4.5],\"roomInterval\":[0,4.5],\"direction\":1,\"side\":1}],\"overrideProperties\":[],\"edgeIds\":[\"example-71\"]}",
+                      "~bp_wall_face_length_cd38450f": 4.5,
+                      "~bp_wall_face_wall_id_11a656c1": "example-81",
+                      "~bp_wall_face_wall_label_391282ba": "W9"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-211",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-100\",\"wallId\":\"example-85\",\"sideId\":\"example-88\",\"bindings\":[{\"id\":\"example-101\",\"segmentId\":\"example-86\",\"edgeId\":\"example-72\",\"interval\":[0,3.5],\"roomInterval\":[0,3.5],\"direction\":1,\"side\":1}],\"overrideProperties\":[],\"edgeIds\":[\"example-72\"]}",
+                      "~bp_wall_face_length_cd38450f": 3.5,
+                      "~bp_wall_face_wall_id_11a656c1": "example-85",
+                      "~bp_wall_face_wall_label_391282ba": "W10"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ]
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            },
+            {
+              "created_at": null,
+              "updated_at": null,
+              "created_at_client": null,
+              "updated_at_client": null,
+              "created_at_server": null,
+              "updated_at_server": null,
+              "updated_location": null,
+              "draft": false,
+              "id": "example-row-212",
+              "form_values": {
+                "~bp_room_name_4e5f2668": {
+                  "choice_value": [],
+                  "other_value": [
+                    {
+                      "value": "Bathroom",
+                      "label": "Bathroom"
+                    }
+                  ]
+                },
+                "~bp_room_vertices_58538c6c": "{\"version\":2,\"unit\":\"meters\",\"vertices\":[{\"x\":4.62,\"y\":4.12,\"id\":\"example-103\"},{\"id\":\"example-123\",\"x\":5,\"y\":4.12,\"physicalBoundaryId\":\"example-122\"},{\"id\":\"example-125\",\"x\":5.12,\"y\":4.12,\"physicalBoundaryId\":\"example-124\"},{\"x\":8.12,\"y\":4.12,\"id\":\"example-104\"},{\"x\":8.12,\"y\":7.62,\"id\":\"example-105\"},{\"x\":4.62,\"y\":7.62,\"id\":\"example-106\"}]}",
+                "~bp_room_model_4b8e78c0": "{\"version\":2,\"overrideProperties\":[],\"providerProperties\":[],\"id\":\"example-102\",\"edges\":[{\"id\":\"example-107\",\"startId\":\"example-103\",\"endId\":\"example-123\"},{\"id\":\"example-126\",\"startId\":\"example-123\",\"endId\":\"example-125\",\"profile\":{\"wallId\":\"example-52\",\"sideSign\":-1}},{\"id\":\"example-127\",\"startId\":\"example-125\",\"endId\":\"example-104\"},{\"id\":\"example-108\",\"startId\":\"example-104\",\"endId\":\"example-105\"},{\"id\":\"example-109\",\"startId\":\"example-105\",\"endId\":\"example-106\"},{\"id\":\"example-110\",\"startId\":\"example-106\",\"endId\":\"example-103\"}],\"defaultProperties\":[],\"defaultValues\":{}}",
+                "~bp_room_elevation_36b0e6ea": 0,
+                "~bp_room_structural_clear_height_a87290f8": 2.7,
+                "~bp_room_area_3c7ae2ce": 12.25,
+                "~bp_room_perimeter_23018b86": 14,
+                "~bp_room_id_934a75ee": "example-102",
+                "~floor_finish_e9830d92": {
+                  "choice_value": [
+                    {
+                      "value": "tiles",
+                      "label": "Tiles"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~replace_floor_finish_66d9824b": {
+                  "choice_value": [
+                    {
+                      "value": "yes",
+                      "label": "Yes"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~plan_room_condition_a5ded8e3": {
+                  "choice_value": [
+                    {
+                      "value": "good",
+                      "label": "Good"
+                    }
+                  ],
+                  "other_value": []
+                },
+                "~plan_observations_c77e7759": [],
+                "~bp_columns_c4a54e7d": [],
+                "~bp_beams_97dc360e": [],
+                "~bp_objects_73ecd882": [],
+                "~bp_walls_130fb5f": [
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-213",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-128\",\"wallId\":\"example-19\",\"sideId\":\"example-21\",\"bindings\":[{\"id\":\"example-129\",\"segmentId\":\"example-20\",\"edgeId\":\"example-107\",\"interval\":[0,0.3799999999999999],\"roomInterval\":[0,0.3799999999999999],\"direction\":-1,\"side\":-1}],\"overrideProperties\":[],\"edgeIds\":[\"example-107\"]}",
+                      "~bp_wall_face_length_cd38450f": 0.38,
+                      "~bp_wall_face_wall_id_11a656c1": "example-19",
+                      "~bp_wall_face_wall_label_391282ba": "W3"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-214",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-130\",\"wallId\":\"example-52\",\"sideId\":\"example-54\",\"bindings\":[{\"id\":\"example-131\",\"segmentId\":\"example-53\",\"edgeId\":\"example-127\",\"interval\":[0,2.999999999999999],\"roomInterval\":[0,2.999999999999999],\"direction\":-1,\"side\":-1}],\"overrideProperties\":[\"surface_finish\"],\"edgeIds\":[\"example-127\"]}",
+                      "~bp_wall_face_length_cd38450f": 3.12,
+                      "~bp_wall_face_wall_id_11a656c1": "example-52",
+                      "~bp_wall_face_wall_label_391282ba": "W7"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-215",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-132\",\"wallId\":\"example-111\",\"sideId\":\"example-114\",\"bindings\":[{\"id\":\"example-133\",\"segmentId\":\"example-112\",\"edgeId\":\"example-108\",\"interval\":[0,3.5],\"roomInterval\":[0,3.5],\"direction\":1,\"side\":1}],\"overrideProperties\":[],\"edgeIds\":[\"example-108\"]}",
+                      "~bp_wall_face_length_cd38450f": 3.5,
+                      "~bp_wall_face_wall_id_11a656c1": "example-111",
+                      "~bp_wall_face_wall_label_391282ba": "W11"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-216",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-134\",\"wallId\":\"example-115\",\"sideId\":\"example-118\",\"bindings\":[{\"id\":\"example-135\",\"segmentId\":\"example-116\",\"edgeId\":\"example-109\",\"interval\":[0,3.499999999999999],\"roomInterval\":[0,3.499999999999999],\"direction\":1,\"side\":1}],\"overrideProperties\":[],\"edgeIds\":[\"example-109\"]}",
+                      "~bp_wall_face_length_cd38450f": 3.5,
+                      "~bp_wall_face_wall_id_11a656c1": "example-115",
+                      "~bp_wall_face_wall_label_391282ba": "W12"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  },
+                  {
+                    "created_at": null,
+                    "updated_at": null,
+                    "created_at_client": null,
+                    "updated_at_client": null,
+                    "created_at_server": null,
+                    "updated_at_server": null,
+                    "updated_location": null,
+                    "draft": false,
+                    "id": "example-row-217",
+                    "form_values": {
+                      "~bp_wall_face_model_7f6d7efc": "{\"version\":2,\"id\":\"example-136\",\"wallId\":\"example-77\",\"sideId\":\"example-79\",\"bindings\":[{\"id\":\"example-137\",\"segmentId\":\"example-78\",\"edgeId\":\"example-110\",\"interval\":[0,3.5],\"roomInterval\":[0,3.5],\"direction\":-1,\"side\":-1}],\"overrideProperties\":[],\"edgeIds\":[\"example-110\"]}",
+                      "~bp_wall_face_length_cd38450f": 3.5,
+                      "~bp_wall_face_wall_id_11a656c1": "example-77",
+                      "~bp_wall_face_wall_label_391282ba": "W8"
+                    },
+                    "created_duration": null,
+                    "updated_duration": null,
+                    "created_location": null,
+                    "updated_duration_cumulative": null,
+                    "version": 1,
+                    "created_by_id": null,
+                    "updated_by_id": null,
+                    "changeset_id": null,
+                    "geometry": null
+                  }
+                ]
+              },
+              "created_duration": null,
+              "updated_duration": null,
+              "created_location": null,
+              "updated_duration_cumulative": null,
+              "version": 1,
+              "created_by_id": null,
+              "updated_by_id": null,
+              "changeset_id": null,
+              "geometry": null
+            }
+          ]
+        },
+        "created_duration": null,
+        "updated_duration": null,
+        "created_location": null,
+        "updated_duration_cumulative": null,
+        "version": 1,
+        "created_by_id": null,
+        "updated_by_id": null,
+        "changeset_id": null,
+        "geometry": null
+      }
+    ],
+    "rooms": []
+  }
+}
