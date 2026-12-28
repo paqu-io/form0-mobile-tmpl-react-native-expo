@@ -62,6 +62,7 @@ CLI remains the recommended route because it guides project selection and local 
 - Generated supporting-image registry
 - Offline-first storage with `expo-sqlite`
 - Photo and video capture with `expo-image-picker`
+- The building plan in 3D with `expo-gl`
 - form0-cli application-server integration
 
 ## Project layout
@@ -135,6 +136,11 @@ when you sync records. Removing an item from a record does not delete its file.
 
 The permission messages for development and store builds are set in `app.json`; Expo Go uses its
 own.
+
+## The building plan in 3D
+
+`Form0Form` passes `expo-gl`'s `GLView` to `FormRenderer` as `buildingPlanGLView`, which draws the
+plan's 3D view. An app without building plans can leave out both the prop and the package.
 
 ## Connector behavior
 

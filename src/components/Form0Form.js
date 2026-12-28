@@ -1,4 +1,5 @@
 import React, { useCallback, useMemo } from 'react';
+import { GLView } from 'expo-gl';
 import { FormRenderer } from 'form0-react-native';
 import form0Config from '../../form0.config.js';
 import { resolveRenderer } from '../field-renderers/resolver.js';
@@ -203,6 +204,7 @@ export default function Form0Form({
       showPrimaryActionsInViewMode={effectiveShowPrimaryActionsInViewMode}
       imageResolver={effectiveImageResolver}
       mediaPicker={mediaPicker}
+      buildingPlanGLView={GLView}
       renderers={renderers}
       {...props}
     />
