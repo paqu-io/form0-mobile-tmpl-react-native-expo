@@ -20,7 +20,9 @@ import {
   View,
 } from 'react-native';
 import DateTimePicker from '@react-native-community/datetimepicker';
-import { Calendar, Clock } from 'lucide-react-native';
+// One file per icon: Metro ships the whole library when icons come from 'lucide-react-native'.
+import Calendar from 'lucide-react-native/dist/esm/icons/calendar';
+import Clock from 'lucide-react-native/dist/esm/icons/clock';
 import { getFieldComponent, Text, useTheme } from 'form0-react-native';
 
 // The picker opens once the keyboard has closed: typing ends (as when a choice is picked), and a
