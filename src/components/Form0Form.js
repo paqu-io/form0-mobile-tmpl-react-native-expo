@@ -11,6 +11,7 @@ import {
 import { isLocalStorageEnabled, storeStructuredRecord } from '../lib/local-record-store.js';
 import { mediaPicker } from '../lib/media-picker.js';
 import { resolveInitialMode } from '../lib/interaction-mode.js';
+import { startSnapshot } from '../forms/start-record.js';
 
 const FIELD_KEY_MODE = form0Config.output?.useKeys ? 'prefer-key' : 'data-name';
 const cloneRecord = (value) => {
@@ -28,6 +29,7 @@ export default function Form0Form({
   schema,
   initialValues,
   initialSnapshot,
+  startRecord,
   overrideValues,
   mode,
   labelPosition,
@@ -56,6 +58,10 @@ export default function Form0Form({
   }, []);
 
   const schemaElements = useMemo(() => schema?.form?.elements ?? [], [schema]);
+  const exampleSnapshot = useMemo(
+    () => (schema && startRecord ? startSnapshot(schema, startRecord) : undefined),
+    [schema, startRecord]
+  );
   const classifiedEngineOptions = useMemo(
     () =>
       recordKind === undefined
@@ -190,7 +196,7 @@ export default function Form0Form({
       schema={schema}
       engineOptions={classifiedEngineOptions}
       initialValues={initialValues}
-      initialSnapshot={initialSnapshot}
+      initialSnapshot={initialSnapshot ?? exampleSnapshot}
       overrideValues={overrideValues}
       onSubmit={handleSubmit}
       onSnapshotChange={onSnapshotChange}

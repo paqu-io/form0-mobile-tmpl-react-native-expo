@@ -183,7 +183,7 @@ const survey = schemas.get("building-condition-survey");
 const surveyPlan = expandBuildingPlanSchema(survey).buildingPlanMeta[0];
 const planName = (node, name) =>
   surveyPlan.repeatablesByNodeKey[node].fieldsByOriginalDataName[name]?.dataName ?? name;
-const choiceValue = (value) => value?.choice?.[0]?.value ?? value?.other?.[0]?.value ?? null;
+const choiceValue = (value) => value?.choice?.[0]?.value ?? value?.other?.[0]?.label ?? null;
 // The observations list in a room, and its fields.
 const observations = surveyPlan.repeatablesByNodeKey.rooms.fieldsByOriginalDataName.plan_observations;
 const observationName = (name) =>
@@ -214,31 +214,44 @@ async function startPlan() {
   return { snapshot, plan };
 }
 
-test("only the survey starts from an example: one floor, four rooms, doors, windows, a boiler", async () => {
+test("only the survey starts from an example: a house of two floors, with a boiler", async () => {
   assert.equal(await startRecord("nature-observation"), null);
   assert.equal(await startRecord("equipment-checkout"), null);
   const { snapshot, plan } = await startPlan();
   assert.equal(choiceValue(snapshot.raw_values.include_plan), "yes");
-  assert.equal(plan.floors.length, 1);
-  const [floor] = plan.floors;
   assert.deepEqual(
-    floor.rooms.map((room) => choiceValue(room.values.room_name)).sort(),
-    ["Bathroom", "bedroom", "kitchen", "living_room"],
+    plan.floors.map((floor) => floor.rooms.map((room) => choiceValue(room.values.room_name))),
+    [
+      ["living_room", "kitchen", "Hall", "Toilet"],
+      ["Main bedroom", "bedroom", "Landing", "Bathroom"],
+    ],
   );
-  assert.equal(floor.walls.flatMap((wall) => wall.doors).length, 4);
-  assert.equal(floor.walls.flatMap((wall) => wall.windows).length, 4);
-  const objects = floor.rooms.flatMap((room) => room.objects);
+  const openings = (kind) =>
+    plan.floors.map((floor) => floor.walls.flatMap((wall) => wall[kind]).length);
+  assert.deepEqual(openings("doors"), [5, 3]);
+  assert.deepEqual(openings("windows"), [6, 6]);
+  const objects = plan.floors.flatMap((floor) => floor.rooms.flatMap((room) => room.objects));
   assert.deepEqual(
     objects.map((object) => choiceValue(object.values.object_category)),
     ["boiler"],
   );
 });
 
+test("the example answers only the plan: the form sets the rest, such as the date", async () => {
+  const { form_values: answers } = await startRecord("building-condition-survey");
+  const answered = Object.entries(answers).filter(([, value]) => value?.length !== 0);
+  assert.deepEqual(
+    answered.map(([name]) => name),
+    ["include_plan", surveyPlan.repeatablesByNodeKey.floors.preferredKey],
+  );
+});
+
 test("walls take the floor's typical material, and one wall keeps its own", async () => {
   const { plan } = await startPlan();
-  const [floor] = plan.floors;
-  assert.equal(choiceValue(floor.values.wall_material_default), "brick");
-  const materials = floor.walls.map((wall) => choiceValue(wall.properties.wall_material));
+  const materials = plan.floors.flatMap((floor) => {
+    assert.equal(choiceValue(floor.values.wall_material_default), "brick");
+    return floor.walls.map((wall) => choiceValue(wall.properties.wall_material));
+  });
   assert.equal(materials.filter((value) => value === "timber_frame").length, 1);
   assert.ok(materials.every((value) => ["brick", "timber_frame"].includes(value)));
   // A room drawn on a new floor takes that floor's material too.

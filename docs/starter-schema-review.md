@@ -14,7 +14,7 @@ The web and mobile starters contain the same three schemas:
 1. Run `npm run dev`.
 1. Open the local URL printed by Vite, usually `http://localhost:5173`.
 1. Click **Standard Page** in the **Nature Observation** card. Expect the form to open in view mode with empty answers.
-1. Click **Edit** in the form toolbar. Expect editable fields and today's date as the default observation date.
+1. Expect a form ready to edit, with today's date as the default observation date.
 
 For this visual review, use the field interactions below and stop before a successful root submission. The web starter's existing `devServer.submitToConnector` setting is enabled; a successful **Submit** follows that project's connector configuration. The standard CLI walkthrough tests local record preparation in an isolated project.
 
@@ -38,7 +38,6 @@ Reset: use **All forms** and open a fresh form before testing another presentati
 ## Equipment Checkout
 
 1. Open **Equipment Checkout → Standard Page** from the home screen.
-1. Click **Edit** in the form toolbar.
 1. Enter `Alex Morgan` in **Borrower name**.
 1. Enter `Community garden survey` in **Purpose of the loan**.
 1. Choose **Yes** for **Use borrower as collection contact**. Expect **Collection contact** to become `Alex Morgan`.
@@ -62,10 +61,9 @@ Reset: return to **All forms** and open a fresh Equipment Checkout before anothe
 
 ## Building Condition Survey
 
-The survey starts from an example ground floor: four rooms, four doors, four windows, a boiler and some answers. To start it empty, remove the `loadStartRecord` line from its entry in `src/forms/registry.js`.
+The survey starts from an example house: two floors of four rooms, with doors, windows, a column, a beam, a boiler and some answers. To start it empty, remove the `loadStartRecord` line from its entry in `src/forms/registry.js`. The web template's `scripts/make-start-record.mjs` draws the house; change it there.
 
 1. Open **Building Condition Survey → Standard Page** from the home screen.
-1. Click **Edit** in the form toolbar.
 1. Enter `BLD-001` in **Building reference**.
 1. Enter `Riverside Community Hall` in **Building name**.
 1. Enter `Alex Morgan` in **Assessor**.
@@ -74,11 +72,11 @@ The survey starts from an example ground floor: four rooms, four doors, four win
 1. Enter `Water staining around the north window` in **Urgent observation details**.
 1. Choose **Yes** for **Use assessor as follow-up contact**. Expect `Alex Morgan` in **Follow-up contact**.
 1. Check that **Add a building layout** is **Yes** and **Rooms surveyed** is hidden.
-1. Open **Building layout**. Expect the plan with the Living room, Kitchen, Bedroom and Bathroom.
+1. Open **Building layout**. Expect two floors, **Ground floor** and **Upper floor 1**, and the plan of the ground floor with the Living Room, Kitchen, Hall and Toilet.
 1. Open **Ground floor** from the floor list. Expect **Typical wall material** set to **Brick**.
 1. Double-click the **Kitchen** on the plan. Expect **Floor finish** set to **Tiles**, **Room condition** to **Needs attention**, and one observation, `Damp below the window.`
 1. Open **W2**, the wall the kitchen shares with the living room, from the kitchen's **Walls**. Expect **Construction material** set to **Timber frame**, with the **Shared wall** tag.
-1. Open **W5**. Expect **Construction material** set to **Brick**, with the **Floor default** source, and `Damp patch below the window.` in **Damage description**.
+1. Open **W6**, the kitchen's front wall. Expect **Construction material** set to **Brick**, with the **Floor default** source, and `Damp patch below the window.` in **Damage description**.
 1. Select **Urgent follow-up** in **Observed wall condition**. Expect the **Photograph the damage** alert; **Damage photos** stays optional.
 1. Click **OK** in the alert, and save the wall.
 1. Open the kitchen's **Observations** and click **Add**.
@@ -89,7 +87,8 @@ The survey starts from an example ground floor: four rooms, four doors, four win
 1. Enter `Replace the tile` in **Proposed next action**.
 1. Click **Save** again. Expect the observation to be accepted.
 1. Save the kitchen. Expect the floor's room list.
-1. Double-click the **Bathroom** on the plan. Expect **Replace the floor finish?** set to **Yes** and a value in **Finish to order (m²)**.
+1. Save the ground floor, and open **Upper floor 1**.
+1. Double-click the **Bathroom** on the plan. Expect **Replace the floor finish?** set to **Yes** and `5.03` in **Finish to order (m²)**.
 
 Without a layout, the rooms are listed instead:
 

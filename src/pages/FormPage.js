@@ -15,7 +15,7 @@ import {
 export default function FormPage({ formId, onBack }) {
   const { theme, isDark } = useTheme();
   const formDefinition = getFormById(formId);
-  const { schema, loading, error } = useFormSchema(formDefinition?.id);
+  const { schema, startRecord, loading, error } = useFormSchema(formDefinition?.id);
   const storageConfig = form0Config.storage || {};
   const showStorageDebug = storageConfig?.debug === true;
 
@@ -110,6 +110,7 @@ export default function FormPage({ formId, onBack }) {
             schema={schema}
             recordKind="new"
             initialValues={formDefinition.initialValues}
+            startRecord={startRecord}
             onSubmit={handleSubmit}
             onRequestClose={handleRequestClose}
           />
